@@ -1,0 +1,314 @@
+{
+  "screen": "welcome",
+  "overlay": null,
+  "device": "original",
+  "accounts": [
+    {
+      "id": 1,
+      "site": "ShopKart",
+      "username": "demo.user@example.com",
+      "password": "Xk9-demo-Pass!",
+      "notes": "Fake shopping account for this prototype.",
+      "passkey": false,
+      "checked": false
+    },
+    {
+      "id": 2,
+      "site": "Google account",
+      "username": "demo.student@example.com",
+      "password": "Google-demo-27!",
+      "notes": "Sample account. Not a real sign-in.",
+      "passkey": true,
+      "checked": true
+    },
+    {
+      "id": 3,
+      "site": "GitHub",
+      "username": "demo-student",
+      "password": "Git-demo-8x!",
+      "notes": "Sample university projects account.",
+      "passkey": false,
+      "checked": false
+    },
+    {
+      "id": 4,
+      "site": "Campus Library",
+      "username": "demo.student",
+      "password": "Library-demo-6!",
+      "notes": "Sample library account.",
+      "passkey": false,
+      "checked": true
+    }
+  ],
+  "newPhoneAccounts": [],
+  "selected": {
+    "id": 1,
+    "site": "ShopKart",
+    "username": "demo.user@example.com",
+    "password": "Xk9-demo-Pass!",
+    "notes": "Fake shopping account for this prototype.",
+    "passkey": false,
+    "checked": false
+  },
+  "form": {
+    "id": 1,
+    "site": "ShopKart",
+    "username": "demo.user@example.com",
+    "password": "Xk9-demo-Pass!",
+    "notes": "Fake shopping account for this prototype.",
+    "passkey": false,
+    "checked": false
+  },
+  "isNew": false,
+  "query": "",
+  "revealed": false,
+  "unlockMethod": "fingerprint",
+  "pendingUnlockMethod": "fingerprint",
+  "deviceSettings": {
+    "original": {
+      "configured": true
+    },
+    "new": {
+      "configured": false
+    }
+  },
+  "fileSaved": false,
+  "keySaved": false,
+  "currentDraft": {
+    "id": 1,
+    "backup": null,
+    "viewed": false,
+    "sourceDevice": "original"
+  },
+  "latestKit": null,
+  "lastBackup": null,
+  "readiness": 0,
+  "words": [
+    "amber",
+    "maple",
+    "dawn",
+    "ocean",
+    "blossom",
+    "coral",
+    "island",
+    "meadow",
+    "harbor",
+    "copper",
+    "breeze",
+    "hazel"
+  ],
+  "practiceKey": [
+    "velvet",
+    "fern",
+    "breeze",
+    "ocean",
+    "blossom",
+    "coral",
+    "gentle",
+    "lake",
+    "silver",
+    "copper",
+    "breeze",
+    "hazel"
+  ],
+  "practiceAccounts": [
+    {
+      "id": 1,
+      "site": "Sample Shop",
+      "username": "fake.student@example.com",
+      "password": "Shop-demo-24!",
+      "notes": "Fake shopping account for this prototype.",
+      "passkey": false,
+      "checked": false
+    },
+    {
+      "id": 4,
+      "site": "Sample Library",
+      "username": "fake.student@example.com",
+      "password": "Library-demo-6!",
+      "notes": "Sample library account.",
+      "passkey": false,
+      "checked": true
+    }
+  ],
+  "confirmValue": "",
+  "keyError": "",
+  "restoreValue": "",
+  "errorType": "wrong",
+  "practiceStep": 0,
+  "practiceCompleted": false,
+  "practiceKeyValue": "",
+  "practiceKeyError": "",
+  "practiceRestored": false,
+  "savedBackups": [
+    {
+      "id": 1,
+      "name": "PasskeyCompass-kit-1.pcbak",
+      "accounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        },
+        {
+          "id": 3,
+          "site": "GitHub",
+          "username": "demo-student",
+          "password": "Git-demo-8x!",
+          "notes": "Sample university projects account.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 4,
+          "site": "Campus Library",
+          "username": "demo.student",
+          "password": "Library-demo-6!",
+          "notes": "Sample library account.",
+          "passkey": false,
+          "checked": true
+        }
+      ],
+      "location": "Computer",
+      "createdAt": "1 Oct 2026, 12:00",
+      "sourceDevice": "original",
+      "confirmed": true
+    }
+  ],
+  "selectedBackup": {
+    "id": 1,
+    "name": "PasskeyCompass-kit-1.pcbak",
+    "accounts": [
+      {
+        "id": 1,
+        "site": "ShopKart",
+        "username": "demo.user@example.com",
+        "password": "Xk9-demo-Pass!",
+        "notes": "Fake shopping account for this prototype.",
+        "passkey": false,
+        "checked": false
+      },
+      {
+        "id": 2,
+        "site": "Google account",
+        "username": "demo.student@example.com",
+        "password": "Google-demo-27!",
+        "notes": "Sample account. Not a real sign-in.",
+        "passkey": true,
+        "checked": true
+      },
+      {
+        "id": 3,
+        "site": "GitHub",
+        "username": "demo-student",
+        "password": "Git-demo-8x!",
+        "notes": "Sample university projects account.",
+        "passkey": false,
+        "checked": false
+      },
+      {
+        "id": 4,
+        "site": "Campus Library",
+        "username": "demo.student",
+        "password": "Library-demo-6!",
+        "notes": "Sample library account.",
+        "passkey": false,
+        "checked": true
+      }
+    ],
+    "location": "Computer",
+    "createdAt": "1 Oct 2026, 12:00",
+    "sourceDevice": "original",
+    "confirmed": true
+  },
+  "verifiedBackupId": 1,
+  "service": "Google account",
+  "serviceChecks": {
+    "Google account": [
+      true,
+      true,
+      false
+    ],
+    "GitHub": [
+      false,
+      false,
+      false
+    ]
+  },
+  "formError": "",
+  "promptMethod": "fingerprint",
+  "authenticationFailed": false,
+  "pickerLocation": "Computer",
+  "savePurpose": "backup",
+  "openLocation": "Computer",
+  "availableBackups": [
+    {
+      "id": 1,
+      "name": "PasskeyCompass-kit-1.pcbak",
+      "accounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        },
+        {
+          "id": 3,
+          "site": "GitHub",
+          "username": "demo-student",
+          "password": "Git-demo-8x!",
+          "notes": "Sample university projects account.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 4,
+          "site": "Campus Library",
+          "username": "demo.student",
+          "password": "Library-demo-6!",
+          "notes": "Sample library account.",
+          "passkey": false,
+          "checked": true
+        }
+      ],
+      "location": "Computer",
+      "createdAt": "1 Oct 2026, 12:00",
+      "sourceDevice": "original",
+      "confirmed": true
+    }
+  ],
+  "pickerBackupId": 1,
+  "saveError": "",
+  "length": 16,
+  "letters": true,
+  "numbers": true,
+  "symbols": true,
+  "charset": "reference-options-selected",
+  "generated": "fY4-demo-8X!pQ2#z",
+  "toast": ""
+}

@@ -1,0 +1,134 @@
+{
+  "welcome": {
+    "title": "Get started",
+    "description": "Unlock this phone with your fingerprint. Recover on another phone with both your file and key.",
+    "insightTitle": "Two different jobs",
+    "insight": "Unlocking opens the vault already on this phone. Recovery brings saved accounts to another phone using two things you kept beforehand."
+  },
+  "setup": {
+    "title": "Set up unlock",
+    "description": "Choose how to open this phone’s vault. The identity prompt is simulated.",
+    "insightTitle": "A local unlock choice",
+    "insight": "Fingerprint and phone screen lock are ways to open this phone. Changing between them does not replace your recovery key."
+  },
+  "vault": {
+    "title": "Your vault",
+    "description": "Find saved accounts, copy a password, or add fake details. Back up after making changes.",
+    "insightTitle": "Changes need a fresh backup",
+    "insight": "Adding, editing, or deleting an account changes this vault only. An older backup still contains the older account details."
+  },
+  "detail": {
+    "title": "Account details",
+    "description": "View the password and update sign-in status. Statuses are based on what you enter.",
+    "insightTitle": "Status is your own record",
+    "insight": "Account checks and passkey labels reflect what you enter here. Compass does not verify access with the service."
+  },
+  "edit": {
+    "title": "Add or edit an account",
+    "description": "Use fake details only. Required fields are checked before saving.",
+    "insightTitle": "Use made-up details",
+    "insight": "Save changes to update the demo vault. Cancel leaves the saved account alone. Never enter a real password in this prototype."
+  },
+  "locked": {
+    "title": "Vault locked",
+    "description": "Your saved accounts stay on this phone. Unlocking does not restore a backup.",
+    "insightTitle": "Locked is not lost",
+    "insight": "The accounts are still on this phone. Unlock them here; use recovery only when you need to restore a backup."
+  },
+  "recovery": {
+    "title": "Recovery readiness",
+    "description": "Prepare a recovery kit or use an existing kit on a new phone. The sample walkthrough is optional help.",
+    "insightTitle": "Prepare now. Restore when needed.",
+    "insight": "Make a kit to save your accounts and matching key. Use that kit on a new phone when needed. The optional walkthrough only teaches the steps."
+  },
+  "backup": {
+    "title": "Save a backup",
+    "description": "The kit needs two items: a backup file and a separately saved recovery key.",
+    "insightTitle": "You choose the storage",
+    "insight": "USB drive, Computer, Google Drive, and OneDrive are simulated picker destinations—not storage or sync supplied by Compass."
+  },
+  "key": {
+    "title": "Save your recovery key",
+    "description": "Save all 12 words separately. The app cannot replace a lost key or keep a recovery copy.",
+    "insightTitle": "Keep the matching 12 words",
+    "insight": "Copy every word in order and keep the key apart from the file. Do not rely on this phone as the only place you can find either item."
+  },
+  "confirm-key": {
+    "title": "Confirm the saved key",
+    "description": "Enter all 12 words from your saved copy. A matching complete key finishes the kit.",
+    "insightTitle": "Check your saved copy",
+    "insight": "Enter the complete 12-word key from the copy you kept. This checks the whole key; it does not restore any accounts."
+  },
+  "kit-done": {
+    "title": "Recovery kit ready",
+    "description": "Both items are saved. Keep them in separate safe places and update the file after changes.",
+    "insightTitle": "Prepared is not synced",
+    "insight": "Your file is a snapshot, not a live copy. Export a fresh backup after changes and keep the matching recovery key accessible."
+  },
+  "practice": {
+    "title": "Sample walkthrough",
+    "description": "An optional tutorial with two sample accounts—not recovery of your own vault.",
+    "insightTitle": "A separate practice space",
+    "insight": "The two sample accounts belong to this exercise. Restoring them does not replace your own demo vault or test your personal backup."
+  },
+  "practice-done": {
+    "title": "Walkthrough complete",
+    "description": "The sample restore worked. You still need your own backup file and recovery key.",
+    "insightTitle": "Practice builds confidence",
+    "insight": "You have rehearsed the restore steps. On another phone, you would still need your own current file and its matching key."
+  },
+  "restore": {
+    "title": "Restore on a new phone",
+    "description": "Choose a saved demo snapshot for a separate simulated new phone. Bring its matching key; there is no email or support reset.",
+    "insightTitle": "Start with the file",
+    "insight": "Choose the backup you want to restore, then supply its matching recovery key. Your new phone’s fingerprint cannot open the old backup."
+  },
+  "restore-key": {
+    "title": "Enter the recovery key",
+    "description": "The matching key opens the selected backup. A wrong key leaves the current vault unchanged.",
+    "insightTitle": "The pair must match",
+    "insight": "A key from a different kit will not work. Checking the file and key does not yet change the new phone."
+  },
+  "checking": {
+    "title": "Checking the backup",
+    "description": "The prototype is checking the sample file and key. No accounts have changed yet.",
+    "insightTitle": "Check before replacing",
+    "insight": "This is a simulated verification. Wait for the result; your current demo accounts stay unchanged during this check."
+  },
+  "verified": {
+    "title": "Backup verified",
+    "description": "Review the selected snapshot. The new phone changes only after confirmation; the original phone is untouched.",
+    "insightTitle": "Review before you replace",
+    "insight": "Restoring replaces the new phone’s vault, not the original phone. Review the selected accounts; confirm separately before anything changes."
+  },
+  "restore-done": {
+    "title": "New phone restored",
+    "description": "The chosen snapshot is now in the simulated new phone. The original phone is unchanged.",
+    "insightTitle": "Two phones, separate vaults",
+    "insight": "Passwords and notes are restored, not biometrics or passkeys. Sign-in checklist entries are unconfirmed on the new phone; check them with the provider again. The original phone is unchanged."
+  },
+  "error": {
+    "title": "Restore stopped safely",
+    "description": "Follow the error’s next action. The current vault is unchanged.",
+    "insightTitle": "Your current vault is safe",
+    "insight": "A failed check has not replaced any accounts. Follow the error-specific retry action. There is no reset email or support recovery."
+  },
+  "passkeys": {
+    "title": "Passkey guidance",
+    "description": "Learn where a service manages passkeys. Compass does not create or store them.",
+    "insightTitle": "Guidance, not management",
+    "insight": "Passkeys are managed by each service and its supported providers. Compass only helps you understand and record your sign-in options."
+  },
+  "service": {
+    "title": "Service guidance",
+    "description": "Check sign-in and recovery options with the service. Keep the old password until you have verified access.",
+    "insightTitle": "Verify with the service",
+    "insight": "Keep the old password until you have checked another sign-in and the service’s recovery options. Checklist marks are self-reported."
+  },
+  "settings": {
+    "title": "App settings",
+    "description": "Change this phone’s unlock method. This does not change what is needed for recovery.",
+    "insightTitle": "Phone settings stay local",
+    "insight": "Changing the unlock method affects this phone only. It does not change the file-and-key requirement for recovery elsewhere."
+  }
+}

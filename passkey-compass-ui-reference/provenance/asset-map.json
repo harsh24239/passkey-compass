@@ -1,0 +1,116 @@
+{
+  "assets": [
+    {
+      "originalPath": "src/assets/logo.png",
+      "referencePath": "assets/branding/logo.png",
+      "bytes": 1880251,
+      "sha256": "70e57fa9c10636aba61395c28c56789232756b642c91b453b85a5b6f72ef7cab"
+    },
+    {
+      "originalPath": "src/imports/My_First_Board.jpg",
+      "referencePath": "references/flowcharts/My_First_Board.jpg",
+      "bytes": 133865,
+      "sha256": "7dc0f89f3d9b2da17e6253361c3d27f9ba9b611a0ddcb11bd4a9170038443cbb"
+    },
+    {
+      "originalPath": "src/imports/My_First_Board__1_.jpg",
+      "referencePath": "references/flowcharts/My_First_Board__1_.jpg",
+      "bytes": 154798,
+      "sha256": "f5201ed8201a089e0e1e2b1a43fc06cbd60fc3cec37c2db61cd6113a1d753362"
+    },
+    {
+      "originalPath": "src/imports/My_First_Board__3_.jpg",
+      "referencePath": "references/flowcharts/My_First_Board__3_.jpg",
+      "bytes": 91384,
+      "sha256": "2338dc85ebfde75dadf8387b59bce2251ac1324ebf55abcb3a2dba82d9eb2332"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-09-30_at_20.12.26.png",
+      "referencePath": "references/screenshots/Screenshot_2026-09-30_at_20.12.26.png",
+      "bytes": 318022,
+      "sha256": "a522d02d766adcd7d9425efa0989b487a4996a9a998f04e29cb948111029dc15"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-09-30_at_20.12.34.png",
+      "referencePath": "references/screenshots/Screenshot_2026-09-30_at_20.12.34.png",
+      "bytes": 653028,
+      "sha256": "68528a70217cc279df04db4221a9faf39d7fd0e0b73ea415a3c8e3fa682343ed"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_13.20.41.png",
+      "referencePath": "references/screenshots/Screenshot_2026-10-01_at_13.20.41.png",
+      "bytes": 45545,
+      "sha256": "e28f098baa2d2296358b80383d49fc68c01ddbd6787d0bb03e26967cc0eb8e80"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_13.23.13.png",
+      "referencePath": "references/screenshots/Screenshot_2026-10-01_at_13.23.13.png",
+      "bytes": 107096,
+      "sha256": "97d0f602789cfdc7b07f71153256db898462fed704393f2f46b1c4a16762edd1"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_13.23.37.png",
+      "referencePath": "references/screenshots/Screenshot_2026-10-01_at_13.23.37.png",
+      "bytes": 93192,
+      "sha256": "1ae5afc33684907a9c224114784b29516fe95175d600d89cf5e0cfc08dbd7859"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_17.31.19.png",
+      "referencePath": "references/screenshots/Screenshot_2026-10-01_at_17.31.19.png",
+      "bytes": 47624,
+      "sha256": "cf9bff3a1713174a4d88833055f8bf98423707e21e27a01bb5916e5b14ccac4f"
+    },
+    {
+      "originalPath": "src/imports/Vault_Recovery_Flowchart.jpg",
+      "referencePath": "references/flowcharts/Vault_Recovery_Flowchart.jpg",
+      "bytes": 1156153,
+      "sha256": "c3932b8a5a870db61250ed18fc73d29876ac2a40e46fe8d7b16863257bf4fe7c"
+    },
+    {
+      "originalPath": "src/imports/Vault_Recovery_Flowchart__1_.jpg",
+      "referencePath": "references/flowcharts/Vault_Recovery_Flowchart__1_.jpg",
+      "bytes": 1150496,
+      "sha256": "36752dcf8357c4ee789e7e765af49b18f7949583b2759e92c93eb53a4627fb28"
+    },
+    {
+      "originalPath": "src/imports/image-1.png",
+      "referencePath": "references/screenshots/image-1.png",
+      "bytes": 51404,
+      "sha256": "75e56f0c78b3e7eb440fb30b2ba12e4b06b4df812176bb52039e3c8d5ce5769d"
+    },
+    {
+      "originalPath": "src/imports/image-2.png",
+      "referencePath": "references/screenshots/image-2.png",
+      "bytes": 56187,
+      "sha256": "19674c925e6579d31443dd269968ea87ce7650527c2b353d7842a75dc0154260"
+    },
+    {
+      "originalPath": "src/imports/image-3.png",
+      "referencePath": "references/screenshots/image-3.png",
+      "bytes": 38602,
+      "sha256": "287fea221b8234ea805f4cc712201dff3378eef50cd68478ecc40a1a6d8f4c69"
+    },
+    {
+      "originalPath": "src/imports/image.png",
+      "referencePath": "references/screenshots/image.png",
+      "bytes": 117504,
+      "sha256": "3fdd29544dcde72ecd592c0cf3560b64cb86155efbaaa41c92e02fbda284ab9a"
+    },
+    {
+      "originalPath": "src/styles/theme.css",
+      "referencePath": "design-tokens/theme.css",
+      "bytes": 1418,
+      "sha256": "1166351bcb8a32e49be36a821f5fd5a27d28a62cd7f2441ae1fe70f461ec8a6c"
+    }
+  ],
+  "excludedReferences": [
+    {
+      "originalPath": "src/imports/Screenshot_2026-09-30_at_20.11.15.png",
+      "reason": "Unrelated BitePass project; retained only in original/archive."
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_15.51.15.png",
+      "reason": "Unrelated BitePass project; retained only in original/archive."
+    }
+  ]
+}

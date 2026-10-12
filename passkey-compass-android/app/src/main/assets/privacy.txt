@@ -1,0 +1,26 @@
+Passkey Compass — privacy and local data
+Updated 12 October 2026
+
+Your vault stays on this device
+Passkey Compass stores vault accounts in encrypted files in private app storage. There is no app account, company vault server, automatic synchronization, advertising, analytics or crash-report upload in this build. The app does not request Android's INTERNET permission.
+
+Phone authentication
+Android confirms strong biometrics or the phone's screen lock and authorizes a Keystore operation. Passkey Compass does not receive your biometric template, PIN, pattern or phone password. A preferred prompt does not change the dual-authenticator key policy. Unlocking this phone is separate from recovery on another phone.
+
+Backups you choose
+Backups are encrypted before being written to the document destination you select. The selected provider may be a local folder or a third-party cloud provider; that provider's privacy and retention policies apply. The backup contains your vault snapshot, not your recovery key or provider-managed passkeys. Readback verifies saved bytes; it does not prove completed cloud upload or continuing availability.
+
+Your recovery key
+Keep the encrypted .pcbak file and its matching recovery key separately. The key is shown once during creation. It is not retained in a recoverable form by the app. Losing either item can prevent recovery. There is no reset email or support recovery path.
+
+Clipboard and display
+Copying puts a password or recovery key into Android's clipboard. The app marks it sensitive where supported and attempts to clear only its owned entry after about one minute for passwords or five minutes for recovery keys. Android can deny background clipboard access, and the app cannot run its cleanup after its process has stopped. Clipboard history, synchronization and copies read by another app or keyboard are outside this cleanup. The app protects its window from ordinary screenshots and locks when you leave it. These controls do not protect a compromised device or guarantee that managed-runtime memory has been erased.
+
+External guidance
+Official passkey links open only when tapped, in another app or browser. Leaving the app locks the vault. Browsing is governed by the external app and provider, not Passkey Compass.
+
+Removal and retained data
+Deleting an account changes the current vault, not existing backups or retained restore generations. Settings provides reviewed removal of eligible inactive copies and unused device keys after a current recovery-kit check. Erase local vault requires fresh phone authentication and removes this app's local vault files and device keys; it does not remove external backup files. Uninstalling, clearing app data or erasing the local vault can make accounts inaccessible; export and verify a kit first. File deletion does not guarantee physical flash erasure. Copies held by selected document providers must be removed there. Cancelling a backup save may leave an incomplete encrypted file at the selected destination; remove that file before trying again.
+
+Notice scope
+This offline notice describes the data handling of the installed app. It does not describe the practices of document providers, keyboards, browsers or other apps you choose to use. Their own privacy policies apply to data they receive.

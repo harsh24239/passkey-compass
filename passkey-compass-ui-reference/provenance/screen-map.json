@@ -1,0 +1,128 @@
+{
+  "source": "src/app/App.tsx",
+  "sha256": "2f92520003ab636b52911c3429a47b193dc01b36de6317a45f3bdf5e05d8153a",
+  "screens": [
+    {
+      "id": "welcome",
+      "name": "WelcomeScreen",
+      "sourceLine": 2130
+    },
+    {
+      "id": "setup",
+      "name": "SetupScreen",
+      "sourceLine": 2181
+    },
+    {
+      "id": "vault",
+      "name": "VaultScreen",
+      "sourceLine": 2283
+    },
+    {
+      "id": "locked",
+      "name": "LockedScreen",
+      "sourceLine": 2385
+    },
+    {
+      "id": "detail",
+      "name": "DetailScreen",
+      "sourceLine": 2415
+    },
+    {
+      "id": "edit",
+      "name": "EditScreen",
+      "sourceLine": 2508
+    },
+    {
+      "id": "recovery",
+      "name": "RecoveryScreen",
+      "sourceLine": 2595
+    },
+    {
+      "id": "backup",
+      "name": "BackupScreen",
+      "sourceLine": 2709
+    },
+    {
+      "id": "key",
+      "name": "KeyScreen",
+      "sourceLine": 2766
+    },
+    {
+      "id": "confirm-key",
+      "name": "ConfirmKeyScreen",
+      "sourceLine": 2802
+    },
+    {
+      "id": "kit-done",
+      "name": "KitDoneScreen",
+      "sourceLine": 2866
+    },
+    {
+      "id": "practice",
+      "name": "PracticeScreen",
+      "sourceLine": 2898
+    },
+    {
+      "id": "practice-done",
+      "name": "PracticeDoneScreen",
+      "sourceLine": 3022
+    },
+    {
+      "id": "restore",
+      "name": "RestoreScreen",
+      "sourceLine": 3041
+    },
+    {
+      "id": "restore-key",
+      "name": "RestoreKeyScreen",
+      "sourceLine": 3087
+    },
+    {
+      "id": "checking",
+      "name": "CheckingScreen",
+      "sourceLine": 3158
+    },
+    {
+      "id": "verified",
+      "name": "VerifiedScreen",
+      "sourceLine": 3169
+    },
+    {
+      "id": "restore-done",
+      "name": "RestoreDoneScreen",
+      "sourceLine": 3216
+    },
+    {
+      "id": "error",
+      "name": "ErrorScreen",
+      "sourceLine": 3246
+    },
+    {
+      "id": "passkeys",
+      "name": "PasskeysScreen",
+      "sourceLine": 3307
+    },
+    {
+      "id": "service",
+      "name": "ServiceScreen",
+      "sourceLine": 3354
+    },
+    {
+      "id": "settings",
+      "name": "SettingsScreen",
+      "sourceLine": 3428
+    }
+  ],
+  "dialogs": [
+    "biometric",
+    "save",
+    "open",
+    "delete",
+    "replace",
+    "generator",
+    "external"
+  ],
+  "missing": [
+    "baseline/refined wording study mode"
+  ]
+}

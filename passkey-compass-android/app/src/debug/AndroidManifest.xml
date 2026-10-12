@@ -1,0 +1,6 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Debug QA can inspect the separately installed minified delivery artifact. -->
+    <queries>
+        <package android:name="com.passkeycompass" />
+    </queries>
+</manifest>

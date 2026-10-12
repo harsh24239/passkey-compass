@@ -1,0 +1,59 @@
+node_modules/
+dist/
+build/
+.gradle/
+.kotlin/
+.cache/
+.DS_Store
+.env*
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+
+# Machine-specific Android SDK location
+passkey-compass-android/local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pkcs12
+*.apk
+*.aab
+keystore.properties
+
+# Android Studio and native build metadata
+.idea/
+*.iml
+.cxx/
+externalNativeBuild/
+
+# Python verification-tool outputs
+__pycache__/
+*.py[cod]
+
+# Local delivery bundles are uploaded as GitHub Release assets, not source history.
+/releases/*
+!/releases/.gitignore
+
+.claude-replay.*
+.tmp-*
+/__agent__/
+/.figma/design-context/
+
+# Platform-managed agentplat state, not project source. In the
+# client-initiated single-repo workspace layout (make's `Path: "."` spec) the
+# repo root IS the workspace root, so these land inside this repo rather than
+# beside it.
+/.cursor/
+/.figma/
+/AGENTS.md
+/CLAUDE.md
+**/.cursor/
+**/.figma/
+**/AGENTS.md
+**/CLAUDE.md
+/.plugins/
+/.opencode-skills/

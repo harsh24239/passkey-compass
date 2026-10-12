@@ -1,0 +1,20 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application>
+        <!-- Receiver lives in the test APK's separate UID; never packaged in the app. -->
+        <activity
+            android:name="com.passkeycompass.security.ClipboardReceiverActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+    </application>
+    <instrumentation
+        android:name="androidx.test.runner.AndroidJUnitRunner"
+        android:targetPackage="${compassTargetPackage}"
+        android:functionalTest="false"
+        android:handleProfiling="false" />
+    <!-- Separate opt-in runner: fixture classes are in the test APK only. -->
+    <instrumentation
+        android:name="com.passkeycompass.ui.vault.VaultUiJourneyRunner"
+        android:targetPackage="${compassTargetPackage}"
+        android:functionalTest="true"
+        android:handleProfiling="false" />
+</manifest>

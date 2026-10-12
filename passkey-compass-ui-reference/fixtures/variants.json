@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "welcome",
+    "label": "Get started",
+    "screen": "welcome",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "setup",
+    "label": "Set up unlock",
+    "screen": "setup",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "vault",
+    "label": "Your vault",
+    "screen": "vault",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "detail",
+    "label": "Account details",
+    "screen": "detail",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "edit",
+    "label": "Add or edit an account",
+    "screen": "edit",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "locked",
+    "label": "Vault locked",
+    "screen": "locked",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "recovery",
+    "label": "Recovery readiness",
+    "screen": "recovery",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "backup",
+    "label": "Save a backup",
+    "screen": "backup",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "key",
+    "label": "Save your recovery key",
+    "screen": "key",
+    "patch": {
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": false
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "fileSaved": true,
+      "words": [
+        "amber",
+        "maple",
+        "dawn",
+        "ocean",
+        "blossom",
+        "coral",
+        "island",
+        "meadow",
+        "harbor",
+        "copper",
+        "breeze",
+        "hazel"
+      ]
+    },
+    "note": ""
+  },
+  {
+    "id": "confirm-key",
+    "label": "Confirm the saved key",
+    "screen": "confirm-key",
+    "patch": {
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": false
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "fileSaved": true,
+      "words": [
+        "amber",
+        "maple",
+        "dawn",
+        "ocean",
+        "blossom",
+        "coral",
+        "island",
+        "meadow",
+        "harbor",
+        "copper",
+        "breeze",
+        "hazel"
+      ]
+    },
+    "note": ""
+  },
+  {
+    "id": "kit-done",
+    "label": "Recovery kit ready",
+    "screen": "kit-done",
+    "patch": {
+      "fileSaved": true,
+      "keySaved": true,
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": true
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "latestKit": {
+        "id": 1,
+        "name": "PasskeyCompass-kit-1.pcbak",
+        "accounts": [
+          {
+            "id": 1,
+            "site": "ShopKart",
+            "username": "demo.user@example.com",
+            "password": "Xk9-demo-Pass!",
+            "notes": "Fake shopping account for this prototype.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 2,
+            "site": "Google account",
+            "username": "demo.student@example.com",
+            "password": "Google-demo-27!",
+            "notes": "Sample account. Not a real sign-in.",
+            "passkey": true,
+            "checked": true
+          },
+          {
+            "id": 3,
+            "site": "GitHub",
+            "username": "demo-student",
+            "password": "Git-demo-8x!",
+            "notes": "Sample university projects account.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 4,
+            "site": "Campus Library",
+            "username": "demo.student",
+            "password": "Library-demo-6!",
+            "notes": "Sample library account.",
+            "passkey": false,
+            "checked": true
+          }
+        ],
+        "location": "Computer",
+        "createdAt": "1 Oct 2026, 12:00",
+        "sourceDevice": "original",
+        "confirmed": true
+      },
+      "lastBackup": "1 Oct 2026, 12:00",
+      "readiness": 2
+    },
+    "note": ""
+  },
+  {
+    "id": "practice",
+    "label": "Sample walkthrough",
+    "screen": "practice",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "practice-done",
+    "label": "Walkthrough complete",
+    "screen": "practice-done",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "restore",
+    "label": "Restore on a new phone",
+    "screen": "restore",
+    "patch": {
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "restore-key",
+    "label": "Enter the recovery key",
+    "screen": "restore-key",
+    "patch": {
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "checking",
+    "label": "Checking the backup",
+    "screen": "checking",
+    "patch": {
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "verified",
+    "label": "Backup verified",
+    "screen": "verified",
+    "patch": {
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "restore-done",
+    "label": "New phone restored",
+    "screen": "restore-done",
+    "patch": {
+      "newPhoneAccounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        },
+        {
+          "id": 3,
+          "site": "GitHub",
+          "username": "demo-student",
+          "password": "Git-demo-8x!",
+          "notes": "Sample university projects account.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 4,
+          "site": "Campus Library",
+          "username": "demo.student",
+          "password": "Library-demo-6!",
+          "notes": "Sample library account.",
+          "passkey": false,
+          "checked": true
+        }
+      ],
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "error",
+    "label": "Restore stopped safely",
+    "screen": "error",
+    "patch": {
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "passkeys",
+    "label": "Passkey guidance",
+    "screen": "passkeys",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "service",
+    "label": "Service guidance",
+    "screen": "service",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "settings",
+    "label": "App settings",
+    "screen": "settings",
+    "patch": {},
+    "note": ""
+  },
+  {
+    "id": "setup-screen-lock",
+    "label": "Set up unlock — phone screen lock",
+    "screen": "setup",
+    "patch": {
+      "pendingUnlockMethod": "pin"
+    },
+    "note": ""
+  },
+  {
+    "id": "setup-new-phone",
+    "label": "Set up unlock — restored phone",
+    "screen": "setup",
+    "patch": {
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "vault-empty",
+    "label": "Vault — empty",
+    "screen": "vault",
+    "patch": {
+      "accounts": []
+    },
+    "note": ""
+  },
+  {
+    "id": "vault-no-results",
+    "label": "Vault — no search matches",
+    "screen": "vault",
+    "patch": {
+      "query": "NoMatchingSite"
+    },
+    "note": ""
+  },
+  {
+    "id": "vault-search",
+    "label": "Vault — filtered search",
+    "screen": "vault",
+    "patch": {
+      "query": "GitHub"
+    },
+    "note": ""
+  },
+  {
+    "id": "vault-toast",
+    "label": "Vault — confirmation status",
+    "screen": "vault",
+    "patch": {
+      "toast": "Demo account saved."
+    },
+    "note": ""
+  },
+  {
+    "id": "detail-revealed",
+    "label": "Account detail — revealed sample password",
+    "screen": "detail",
+    "patch": {
+      "revealed": true
+    },
+    "note": ""
+  },
+  {
+    "id": "detail-no-notes",
+    "label": "Account detail — no notes",
+    "screen": "detail",
+    "patch": {
+      "selected": {
+        "id": 1,
+        "site": "ShopKart",
+        "username": "demo.user@example.com",
+        "password": "Xk9-demo-Pass!",
+        "notes": "",
+        "passkey": false,
+        "checked": false
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "add-account",
+    "label": "Add account — empty form",
+    "screen": "edit",
+    "patch": {
+      "isNew": true,
+      "form": {
+        "id": 5,
+        "site": "",
+        "username": "",
+        "password": "",
+        "notes": "",
+        "passkey": false,
+        "checked": false
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "edit-errors",
+    "label": "Add account — required-field errors",
+    "screen": "edit",
+    "patch": {
+      "isNew": true,
+      "form": {
+        "id": 5,
+        "site": "",
+        "username": "",
+        "password": "",
+        "notes": "",
+        "passkey": false,
+        "checked": false
+      },
+      "formError": "required"
+    },
+    "note": ""
+  },
+  {
+    "id": "locked-screen-lock",
+    "label": "Locked — phone screen lock",
+    "screen": "locked",
+    "patch": {
+      "unlockMethod": "pin"
+    },
+    "note": ""
+  },
+  {
+    "id": "recovery-ready",
+    "label": "Readiness — kit ready",
+    "screen": "recovery",
+    "patch": {
+      "fileSaved": true,
+      "keySaved": true,
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": true
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "latestKit": {
+        "id": 1,
+        "name": "PasskeyCompass-kit-1.pcbak",
+        "accounts": [
+          {
+            "id": 1,
+            "site": "ShopKart",
+            "username": "demo.user@example.com",
+            "password": "Xk9-demo-Pass!",
+            "notes": "Fake shopping account for this prototype.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 2,
+            "site": "Google account",
+            "username": "demo.student@example.com",
+            "password": "Google-demo-27!",
+            "notes": "Sample account. Not a real sign-in.",
+            "passkey": true,
+            "checked": true
+          },
+          {
+            "id": 3,
+            "site": "GitHub",
+            "username": "demo-student",
+            "password": "Git-demo-8x!",
+            "notes": "Sample university projects account.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 4,
+            "site": "Campus Library",
+            "username": "demo.student",
+            "password": "Library-demo-6!",
+            "notes": "Sample library account.",
+            "passkey": false,
+            "checked": true
+          }
+        ],
+        "location": "Computer",
+        "createdAt": "1 Oct 2026, 12:00",
+        "sourceDevice": "original",
+        "confirmed": true
+      },
+      "lastBackup": "1 Oct 2026, 12:00",
+      "readiness": 2
+    },
+    "note": ""
+  },
+  {
+    "id": "recovery-stale",
+    "label": "Readiness — backup needs updating",
+    "screen": "recovery",
+    "patch": {
+      "fileSaved": true,
+      "keySaved": true,
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": true
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "latestKit": {
+        "id": 1,
+        "name": "PasskeyCompass-kit-1.pcbak",
+        "accounts": [
+          {
+            "id": 1,
+            "site": "ShopKart",
+            "username": "demo.user@example.com",
+            "password": "Xk9-demo-Pass!",
+            "notes": "Fake shopping account for this prototype.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 2,
+            "site": "Google account",
+            "username": "demo.student@example.com",
+            "password": "Google-demo-27!",
+            "notes": "Sample account. Not a real sign-in.",
+            "passkey": true,
+            "checked": true
+          },
+          {
+            "id": 3,
+            "site": "GitHub",
+            "username": "demo-student",
+            "password": "Git-demo-8x!",
+            "notes": "Sample university projects account.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 4,
+            "site": "Campus Library",
+            "username": "demo.student",
+            "password": "Library-demo-6!",
+            "notes": "Sample library account.",
+            "passkey": false,
+            "checked": true
+          }
+        ],
+        "location": "Computer",
+        "createdAt": "1 Oct 2026, 12:00",
+        "sourceDevice": "original",
+        "confirmed": true
+      },
+      "lastBackup": "1 Oct 2026, 12:00",
+      "readiness": 1,
+      "accounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        },
+        {
+          "id": 3,
+          "site": "GitHub",
+          "username": "demo-student",
+          "password": "Git-demo-8x!",
+          "notes": "Sample university projects account.",
+          "passkey": false,
+          "checked": false
+        }
+      ]
+    },
+    "note": ""
+  },
+  {
+    "id": "recovery-unfinished",
+    "label": "Readiness — unfinished kit",
+    "screen": "recovery",
+    "patch": {
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": false
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "fileSaved": true,
+      "readiness": 3
+    },
+    "note": ""
+  },
+  {
+    "id": "recovery-practice-complete",
+    "label": "Readiness — tutorial complete, kit unchanged",
+    "screen": "recovery",
+    "patch": {
+      "practiceCompleted": true
+    },
+    "note": ""
+  },
+  {
+    "id": "backup-saved",
+    "label": "Backup — file saved, key pending",
+    "screen": "backup",
+    "patch": {
+      "fileSaved": true,
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": false
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "key-hidden",
+    "label": "Key — hidden after confirmation",
+    "screen": "key",
+    "patch": {
+      "fileSaved": true,
+      "keySaved": true,
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": true
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "latestKit": {
+        "id": 1,
+        "name": "PasskeyCompass-kit-1.pcbak",
+        "accounts": [
+          {
+            "id": 1,
+            "site": "ShopKart",
+            "username": "demo.user@example.com",
+            "password": "Xk9-demo-Pass!",
+            "notes": "Fake shopping account for this prototype.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 2,
+            "site": "Google account",
+            "username": "demo.student@example.com",
+            "password": "Google-demo-27!",
+            "notes": "Sample account. Not a real sign-in.",
+            "passkey": true,
+            "checked": true
+          },
+          {
+            "id": 3,
+            "site": "GitHub",
+            "username": "demo-student",
+            "password": "Git-demo-8x!",
+            "notes": "Sample university projects account.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 4,
+            "site": "Campus Library",
+            "username": "demo.student",
+            "password": "Library-demo-6!",
+            "notes": "Sample library account.",
+            "passkey": false,
+            "checked": true
+          }
+        ],
+        "location": "Computer",
+        "createdAt": "1 Oct 2026, 12:00",
+        "sourceDevice": "original",
+        "confirmed": true
+      },
+      "lastBackup": "1 Oct 2026, 12:00",
+      "readiness": 2
+    },
+    "note": ""
+  },
+  {
+    "id": "confirm-key-error",
+    "label": "Key confirmation — mismatch",
+    "screen": "confirm-key",
+    "patch": {
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": true
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "fileSaved": true,
+      "confirmValue": "incomplete sample words",
+      "keyError": "The complete key does not match. Check all 12 words and their order."
+    },
+    "note": ""
+  },
+  {
+    "id": "kit-stale",
+    "label": "Completed kit — stale snapshot warning",
+    "screen": "kit-done",
+    "patch": {
+      "fileSaved": true,
+      "keySaved": true,
+      "currentDraft": {
+        "id": 1,
+        "backup": {
+          "id": 1,
+          "name": "PasskeyCompass-kit-1.pcbak",
+          "accounts": [
+            {
+              "id": 1,
+              "site": "ShopKart",
+              "username": "demo.user@example.com",
+              "password": "Xk9-demo-Pass!",
+              "notes": "Fake shopping account for this prototype.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 2,
+              "site": "Google account",
+              "username": "demo.student@example.com",
+              "password": "Google-demo-27!",
+              "notes": "Sample account. Not a real sign-in.",
+              "passkey": true,
+              "checked": true
+            },
+            {
+              "id": 3,
+              "site": "GitHub",
+              "username": "demo-student",
+              "password": "Git-demo-8x!",
+              "notes": "Sample university projects account.",
+              "passkey": false,
+              "checked": false
+            },
+            {
+              "id": 4,
+              "site": "Campus Library",
+              "username": "demo.student",
+              "password": "Library-demo-6!",
+              "notes": "Sample library account.",
+              "passkey": false,
+              "checked": true
+            }
+          ],
+          "location": "Computer",
+          "createdAt": "1 Oct 2026, 12:00",
+          "sourceDevice": "original",
+          "confirmed": true
+        },
+        "viewed": true,
+        "sourceDevice": "original"
+      },
+      "latestKit": {
+        "id": 1,
+        "name": "PasskeyCompass-kit-1.pcbak",
+        "accounts": [
+          {
+            "id": 1,
+            "site": "ShopKart",
+            "username": "demo.user@example.com",
+            "password": "Xk9-demo-Pass!",
+            "notes": "Fake shopping account for this prototype.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 2,
+            "site": "Google account",
+            "username": "demo.student@example.com",
+            "password": "Google-demo-27!",
+            "notes": "Sample account. Not a real sign-in.",
+            "passkey": true,
+            "checked": true
+          },
+          {
+            "id": 3,
+            "site": "GitHub",
+            "username": "demo-student",
+            "password": "Git-demo-8x!",
+            "notes": "Sample university projects account.",
+            "passkey": false,
+            "checked": false
+          },
+          {
+            "id": 4,
+            "site": "Campus Library",
+            "username": "demo.student",
+            "password": "Library-demo-6!",
+            "notes": "Sample library account.",
+            "passkey": false,
+            "checked": true
+          }
+        ],
+        "location": "Computer",
+        "createdAt": "1 Oct 2026, 12:00",
+        "sourceDevice": "original",
+        "confirmed": true
+      },
+      "lastBackup": "1 Oct 2026, 12:00",
+      "readiness": 1
+    },
+    "note": ""
+  },
+  {
+    "id": "practice-key",
+    "label": "Practice — enter sample key",
+    "screen": "practice",
+    "patch": {
+      "practiceStep": 1
+    },
+    "note": ""
+  },
+  {
+    "id": "practice-key-error",
+    "label": "Practice — wrong sample key",
+    "screen": "practice",
+    "patch": {
+      "practiceStep": 1,
+      "practiceKeyValue": "incorrect sample words",
+      "practiceKeyError": "Key doesn’t match. Check all 12 words and their order."
+    },
+    "note": ""
+  },
+  {
+    "id": "practice-review",
+    "label": "Practice — sample accounts restored",
+    "screen": "practice",
+    "patch": {
+      "practiceStep": 2,
+      "practiceRestored": true
+    },
+    "note": ""
+  },
+  {
+    "id": "restore-no-backup",
+    "label": "Restore — no demo backups available",
+    "screen": "restore",
+    "patch": {
+      "device": "new",
+      "savedBackups": []
+    },
+    "note": ""
+  },
+  {
+    "id": "restore-no-file",
+    "label": "Restore — no file selected",
+    "screen": "restore-key",
+    "patch": {
+      "device": "new",
+      "selectedBackup": null
+    },
+    "note": ""
+  },
+  {
+    "id": "restore-key-entered",
+    "label": "Restore — complete sample key entered",
+    "screen": "restore-key",
+    "patch": {
+      "device": "new",
+      "restoreValue": "amber maple dawn ocean blossom coral island meadow harbor copper breeze hazel"
+    },
+    "note": ""
+  },
+  {
+    "id": "verified-existing",
+    "label": "Restore preview — existing vault warning",
+    "screen": "verified",
+    "patch": {
+      "device": "new",
+      "newPhoneAccounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        }
+      ]
+    },
+    "note": ""
+  },
+  {
+    "id": "restore-done-configured",
+    "label": "Restore complete — unlock already configured",
+    "screen": "restore-done",
+    "patch": {
+      "device": "new",
+      "newPhoneAccounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        },
+        {
+          "id": 3,
+          "site": "GitHub",
+          "username": "demo-student",
+          "password": "Git-demo-8x!",
+          "notes": "Sample university projects account.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 4,
+          "site": "Campus Library",
+          "username": "demo.student",
+          "password": "Library-demo-6!",
+          "notes": "Sample library account.",
+          "passkey": false,
+          "checked": true
+        }
+      ],
+      "deviceSettings": {
+        "original": {
+          "configured": true
+        },
+        "new": {
+          "configured": true
+        }
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "error-damaged",
+    "label": "Restore error — damaged",
+    "screen": "error",
+    "patch": {
+      "device": "new",
+      "errorType": "damaged"
+    },
+    "note": ""
+  },
+  {
+    "id": "error-version",
+    "label": "Restore error — version",
+    "screen": "error",
+    "patch": {
+      "device": "new",
+      "errorType": "version"
+    },
+    "note": ""
+  },
+  {
+    "id": "error-missing-file",
+    "label": "Restore error — missing-file",
+    "screen": "error",
+    "patch": {
+      "device": "new",
+      "errorType": "missing-file"
+    },
+    "note": ""
+  },
+  {
+    "id": "error-missing-key",
+    "label": "Restore error — missing-key",
+    "screen": "error",
+    "patch": {
+      "device": "new",
+      "errorType": "missing-key"
+    },
+    "note": ""
+  },
+  {
+    "id": "service-github",
+    "label": "Passkey guidance — GitHub",
+    "screen": "service",
+    "patch": {
+      "service": "GitHub"
+    },
+    "note": ""
+  },
+  {
+    "id": "service-complete",
+    "label": "Passkey checklist — self-reported complete",
+    "screen": "service",
+    "patch": {
+      "serviceChecks": {
+        "Google account": [
+          true,
+          true,
+          true
+        ],
+        "GitHub": [
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "settings-screen-lock",
+    "label": "Settings — phone screen lock",
+    "screen": "settings",
+    "patch": {
+      "unlockMethod": "pin"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-biometric",
+    "label": "Dialog — biometric prompt",
+    "screen": "locked",
+    "patch": {
+      "overlay": "biometric"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-biometric-error",
+    "label": "Dialog — authentication failed",
+    "screen": "locked",
+    "patch": {
+      "overlay": "biometric",
+      "authenticationFailed": true
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-credential",
+    "label": "Dialog — device credential prompt",
+    "screen": "locked",
+    "patch": {
+      "overlay": "biometric",
+      "promptMethod": "pin"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-save",
+    "label": "Dialog — save location",
+    "screen": "backup",
+    "patch": {
+      "overlay": "save"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-save-unselected",
+    "label": "Dialog — choose destination first",
+    "screen": "backup",
+    "patch": {
+      "overlay": "save",
+      "pickerLocation": ""
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-save-error",
+    "label": "Dialog — save failed",
+    "screen": "backup",
+    "patch": {
+      "overlay": "save",
+      "saveError": "Couldn’t save the file. Try again or choose another location."
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-open",
+    "label": "Dialog — open backup",
+    "screen": "restore",
+    "patch": {
+      "overlay": "open",
+      "savePurpose": "restore",
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-open-empty",
+    "label": "Dialog — no backups at location",
+    "screen": "restore",
+    "patch": {
+      "overlay": "open",
+      "savePurpose": "restore",
+      "availableBackups": [],
+      "pickerBackupId": 0,
+      "pickerLocation": "USB drive",
+      "openLocation": "USB drive",
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-open-practice",
+    "label": "Dialog — choose sample backup",
+    "screen": "practice",
+    "patch": {
+      "overlay": "open",
+      "savePurpose": "practice"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-delete",
+    "label": "Dialog — delete account",
+    "screen": "detail",
+    "patch": {
+      "overlay": "delete"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-replace",
+    "label": "Dialog — restore to empty phone",
+    "screen": "verified",
+    "patch": {
+      "overlay": "replace",
+      "device": "new"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-replace-existing",
+    "label": "Dialog — replace existing vault",
+    "screen": "verified",
+    "patch": {
+      "overlay": "replace",
+      "device": "new",
+      "newPhoneAccounts": [
+        {
+          "id": 1,
+          "site": "ShopKart",
+          "username": "demo.user@example.com",
+          "password": "Xk9-demo-Pass!",
+          "notes": "Fake shopping account for this prototype.",
+          "passkey": false,
+          "checked": false
+        },
+        {
+          "id": 2,
+          "site": "Google account",
+          "username": "demo.student@example.com",
+          "password": "Google-demo-27!",
+          "notes": "Sample account. Not a real sign-in.",
+          "passkey": true,
+          "checked": true
+        }
+      ]
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-generator",
+    "label": "Dialog — password generator",
+    "screen": "edit",
+    "patch": {
+      "overlay": "generator"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-generator-empty",
+    "label": "Dialog — generator options disabled",
+    "screen": "edit",
+    "patch": {
+      "overlay": "generator",
+      "letters": false,
+      "numbers": false,
+      "symbols": false,
+      "charset": "",
+      "generated": ""
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-external-google",
+    "label": "Dialog — provider link guidance",
+    "screen": "service",
+    "patch": {
+      "overlay": "external"
+    },
+    "note": ""
+  },
+  {
+    "id": "dialog-external-github",
+    "label": "Dialog — GitHub link guidance",
+    "screen": "service",
+    "patch": {
+      "overlay": "external",
+      "service": "GitHub"
+    },
+    "note": ""
+  }
+]

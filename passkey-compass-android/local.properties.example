@@ -1,0 +1,5 @@
+# Copy this file to local.properties and replace the path with the SDK path
+# on the machine running Gradle. Do not commit the machine-specific file.
+#
+# macOS default example:
+# sdk.dir=/Users/your-user/Library/Android/sdk

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.vite-temp/
+*.tsbuildinfo
+.DS_Store

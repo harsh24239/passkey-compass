@@ -1,0 +1,281 @@
+{
+  "scope": "Original export source/assets/configuration, including Figma helpers and OS metadata; excludes installed dependencies, harness state, and inspection report.",
+  "files": [
+    {
+      "originalPath": "src/.DS_Store",
+      "archivePath": "passkey-compass-figma-original/src/.DS_Store",
+      "bytes": 8196,
+      "sha256": "545a97f4c1e11bc54b46cb29cc6b5cdcacc4da074338a21119db32c4280a44ba"
+    },
+    {
+      "originalPath": "src/App.tsx",
+      "archivePath": "passkey-compass-figma-original/src/App.tsx",
+      "bytes": 36,
+      "sha256": "63b294a73a39787f172af8d931d4846faa96685d55e55761607b5a828603f4e4"
+    },
+    {
+      "originalPath": "src/app/App.tsx",
+      "archivePath": "passkey-compass-figma-original/src/app/App.tsx",
+      "bytes": 157419,
+      "sha256": "2f92520003ab636b52911c3429a47b193dc01b36de6317a45f3bdf5e05d8153a"
+    },
+    {
+      "originalPath": "src/assets/logo.png",
+      "archivePath": "passkey-compass-figma-original/src/assets/logo.png",
+      "bytes": 1880251,
+      "sha256": "70e57fa9c10636aba61395c28c56789232756b642c91b453b85a5b6f72ef7cab"
+    },
+    {
+      "originalPath": "src/imports/My_First_Board.jpg",
+      "archivePath": "passkey-compass-figma-original/src/imports/My_First_Board.jpg",
+      "bytes": 133865,
+      "sha256": "7dc0f89f3d9b2da17e6253361c3d27f9ba9b611a0ddcb11bd4a9170038443cbb"
+    },
+    {
+      "originalPath": "src/imports/My_First_Board__1_.jpg",
+      "archivePath": "passkey-compass-figma-original/src/imports/My_First_Board__1_.jpg",
+      "bytes": 154798,
+      "sha256": "f5201ed8201a089e0e1e2b1a43fc06cbd60fc3cec37c2db61cd6113a1d753362"
+    },
+    {
+      "originalPath": "src/imports/My_First_Board__3_.jpg",
+      "archivePath": "passkey-compass-figma-original/src/imports/My_First_Board__3_.jpg",
+      "bytes": 91384,
+      "sha256": "2338dc85ebfde75dadf8387b59bce2251ac1324ebf55abcb3a2dba82d9eb2332"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-09-30_at_20.11.15.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-09-30_at_20.11.15.png",
+      "bytes": 464710,
+      "sha256": "52c43e69796b6e31b47c603d8df66be34ca2fe90c5fd8ea993b74b96f38e33d7"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-09-30_at_20.12.26.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-09-30_at_20.12.26.png",
+      "bytes": 318022,
+      "sha256": "a522d02d766adcd7d9425efa0989b487a4996a9a998f04e29cb948111029dc15"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-09-30_at_20.12.34.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-09-30_at_20.12.34.png",
+      "bytes": 653028,
+      "sha256": "68528a70217cc279df04db4221a9faf39d7fd0e0b73ea415a3c8e3fa682343ed"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_13.20.41.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-10-01_at_13.20.41.png",
+      "bytes": 45545,
+      "sha256": "e28f098baa2d2296358b80383d49fc68c01ddbd6787d0bb03e26967cc0eb8e80"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_13.23.13.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-10-01_at_13.23.13.png",
+      "bytes": 107096,
+      "sha256": "97d0f602789cfdc7b07f71153256db898462fed704393f2f46b1c4a16762edd1"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_13.23.37.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-10-01_at_13.23.37.png",
+      "bytes": 93192,
+      "sha256": "1ae5afc33684907a9c224114784b29516fe95175d600d89cf5e0cfc08dbd7859"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_15.51.15.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-10-01_at_15.51.15.png",
+      "bytes": 56640,
+      "sha256": "2721e6aae6f10a8bfa05647c97f53b2ebbd6024cdb2ba7dab4f887319abc85a0"
+    },
+    {
+      "originalPath": "src/imports/Screenshot_2026-10-01_at_17.31.19.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/Screenshot_2026-10-01_at_17.31.19.png",
+      "bytes": 47624,
+      "sha256": "cf9bff3a1713174a4d88833055f8bf98423707e21e27a01bb5916e5b14ccac4f"
+    },
+    {
+      "originalPath": "src/imports/Vault_Recovery_Flowchart.jpg",
+      "archivePath": "passkey-compass-figma-original/src/imports/Vault_Recovery_Flowchart.jpg",
+      "bytes": 1156153,
+      "sha256": "c3932b8a5a870db61250ed18fc73d29876ac2a40e46fe8d7b16863257bf4fe7c"
+    },
+    {
+      "originalPath": "src/imports/Vault_Recovery_Flowchart__1_.jpg",
+      "archivePath": "passkey-compass-figma-original/src/imports/Vault_Recovery_Flowchart__1_.jpg",
+      "bytes": 1150496,
+      "sha256": "36752dcf8357c4ee789e7e765af49b18f7949583b2759e92c93eb53a4627fb28"
+    },
+    {
+      "originalPath": "src/imports/image-1.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/image-1.png",
+      "bytes": 51404,
+      "sha256": "75e56f0c78b3e7eb440fb30b2ba12e4b06b4df812176bb52039e3c8d5ce5769d"
+    },
+    {
+      "originalPath": "src/imports/image-2.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/image-2.png",
+      "bytes": 56187,
+      "sha256": "19674c925e6579d31443dd269968ea87ce7650527c2b353d7842a75dc0154260"
+    },
+    {
+      "originalPath": "src/imports/image-3.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/image-3.png",
+      "bytes": 38602,
+      "sha256": "287fea221b8234ea805f4cc712201dff3378eef50cd68478ecc40a1a6d8f4c69"
+    },
+    {
+      "originalPath": "src/imports/image.png",
+      "archivePath": "passkey-compass-figma-original/src/imports/image.png",
+      "bytes": 117504,
+      "sha256": "3fdd29544dcde72ecd592c0cf3560b64cb86155efbaaa41c92e02fbda284ab9a"
+    },
+    {
+      "originalPath": "src/index.css",
+      "archivePath": "passkey-compass-figma-original/src/index.css",
+      "bytes": 83,
+      "sha256": "663e2bcbb4f7573fa0ce85c1b633d224bead21b6d58edc97bb22dff855b106e5"
+    },
+    {
+      "originalPath": "src/main.tsx",
+      "archivePath": "passkey-compass-figma-original/src/main.tsx",
+      "bytes": 232,
+      "sha256": "5f49dce6e6cc4b5d678cf529ef892af0ab7dfa6afb300b11ad559224019b8b05"
+    },
+    {
+      "originalPath": "src/styles/fonts.css",
+      "archivePath": "passkey-compass-figma-original/src/styles/fonts.css",
+      "bytes": 140,
+      "sha256": "e19f2dd359a25e1e8e812c22cecbe5fe5a1e4ba5f9451a7db89d4a0a3245e0ec"
+    },
+    {
+      "originalPath": "src/styles/theme.css",
+      "archivePath": "passkey-compass-figma-original/src/styles/theme.css",
+      "bytes": 1418,
+      "sha256": "1166351bcb8a32e49be36a821f5fd5a27d28a62cd7f2441ae1fe70f461ec8a6c"
+    },
+    {
+      "originalPath": "src/vite-env.d.ts",
+      "archivePath": "passkey-compass-figma-original/src/vite-env.d.ts",
+      "bytes": 38,
+      "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+    },
+    {
+      "originalPath": "index.html",
+      "archivePath": "passkey-compass-figma-original/index.html",
+      "bytes": 496,
+      "sha256": "16f108b71b2482701b3c5e12e4f39bb10bebde755c60e4271e4c5d0c52c3e61a"
+    },
+    {
+      "originalPath": "package.json",
+      "archivePath": "passkey-compass-figma-original/package.json",
+      "bytes": 647,
+      "sha256": "92fad69887beebe88c794f10520826adf166a5ebb80836932cb697a8af7770f2"
+    },
+    {
+      "originalPath": "pnpm-lock.yaml",
+      "archivePath": "passkey-compass-figma-original/pnpm-lock.yaml",
+      "bytes": 31587,
+      "sha256": "b5e1dc5911d68ee16ab1b6ef13969a6301f7cf4935d9780ee5f935d84eef7634"
+    },
+    {
+      "originalPath": "tsconfig.json",
+      "archivePath": "passkey-compass-figma-original/tsconfig.json",
+      "bytes": 556,
+      "sha256": "9a1e96d63eaccd5416b2f78ecaccf2b3a27ca71e213fa5859cf5349c66123bf9"
+    },
+    {
+      "originalPath": "vite.config.ts",
+      "archivePath": "passkey-compass-figma-original/vite.config.ts",
+      "bytes": 11751,
+      "sha256": "414a100df447463da3c94c92497f734cc4c9fb2e1ea883ddf9a8ad71ba1e9c15"
+    },
+    {
+      "originalPath": ".mise.toml",
+      "archivePath": "passkey-compass-figma-original/.mise.toml",
+      "bytes": 43,
+      "sha256": "6d2834ef5f78a7dc4c384570a62b895137fdf63df171d237f0747932bd001435"
+    },
+    {
+      "originalPath": ".gitignore",
+      "archivePath": "passkey-compass-figma-original/.gitignore",
+      "bytes": 424,
+      "sha256": "6770e60e045a25964f62df2a396a19b3f5c402facbf43c73c125b021b2fc5674"
+    },
+    {
+      "originalPath": ".gitattributes",
+      "archivePath": "passkey-compass-figma-original/.gitattributes",
+      "bytes": 7728,
+      "sha256": "fdd53ecc7bf79a69d3ef228ec98e0151f10e02702b90b553f04785b61db68354"
+    },
+    {
+      "originalPath": "AGENTS.md",
+      "archivePath": "passkey-compass-figma-original/AGENTS.md",
+      "bytes": 2321,
+      "sha256": "b39f6ead09e39e9f6eb5a132342519fb7bf9c77ab14522f0da38edf9224c6b77"
+    },
+    {
+      "originalPath": "CLAUDE.md",
+      "archivePath": "passkey-compass-figma-original/CLAUDE.md",
+      "bytes": 11,
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+    },
+    {
+      "originalPath": ".figma/make/analyze-routes",
+      "archivePath": "passkey-compass-figma-original/.figma/make/analyze-routes",
+      "bytes": 70,
+      "sha256": "7a81578bcfa5ba5f2105d7165e0cd2d8d1c6151d2a0c5ba766b3ef1c824ee788"
+    },
+    {
+      "originalPath": ".figma/make/deploy",
+      "archivePath": "passkey-compass-figma-original/.figma/make/deploy",
+      "bytes": 88,
+      "sha256": "fe35b0aff744f5aa8bb16eb1590c720ff6b0ff4bce9ede78f73e02bbfd7e7f3f"
+    },
+    {
+      "originalPath": ".figma/make/deploy-preview",
+      "archivePath": "passkey-compass-figma-original/.figma/make/deploy-preview",
+      "bytes": 163,
+      "sha256": "3b82ce85bad03ce7b0e4e288a6e40e5caf119c41a392de3d3420ff17c42d0e8b"
+    },
+    {
+      "originalPath": ".figma/make/dev",
+      "archivePath": "passkey-compass-figma-original/.figma/make/dev",
+      "bytes": 52,
+      "sha256": "91f795e632539988b0fe3de57084839f41a827ba5c274590388f7d0650ec2314"
+    },
+    {
+      "originalPath": ".figma/make/dev.json",
+      "archivePath": "passkey-compass-figma-original/.figma/make/dev.json",
+      "bytes": 959,
+      "sha256": "e78b91a2a63456a6eab9756c3fb6d767dfe3673adcef1dcfe4f52c010238c3e7"
+    },
+    {
+      "originalPath": ".figma/make/format",
+      "archivePath": "passkey-compass-figma-original/.figma/make/format",
+      "bytes": 63,
+      "sha256": "254598ef0d1a61c3abc2a426c7065487ca140c8f9b90e4d66ea05dff20832335"
+    },
+    {
+      "originalPath": ".figma/make/install",
+      "archivePath": "passkey-compass-figma-original/.figma/make/install",
+      "bytes": 90,
+      "sha256": "90705d33ffd6b0700def7f2f304fd24ae04e17af5fc7d8437df44cf546d64891"
+    },
+    {
+      "originalPath": ".figma/make/langserver",
+      "archivePath": "passkey-compass-figma-original/.figma/make/langserver",
+      "bytes": 106,
+      "sha256": "e6b9034d28bbc82e6333a3b77f8d5fd593ac54eeed7e4e76569329fdbb534fff"
+    },
+    {
+      "originalPath": ".figma/make/site.json",
+      "archivePath": "passkey-compass-figma-original/.figma/make/site.json",
+      "bytes": 296,
+      "sha256": "9d863d38fd9eb3b14a78cbdaf80e5b4847c08cd6977a9aa4f79c59c05ed85881"
+    },
+    {
+      "originalPath": ".DS_Store",
+      "archivePath": "passkey-compass-figma-original/.DS_Store",
+      "bytes": 8196,
+      "sha256": "40ed47460ad4906d577943aca0c4c69a317b06deef8c9f8fc33028326b9f041a"
+    }
+  ]
+}
