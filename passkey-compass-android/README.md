@@ -1,35 +1,63 @@
-# Passkey Compass Android
+# Passkey Compass Android application
 
-This is the native Kotlin + Jetpack Compose application. It is separate from the React/Figma prototype at the repository root.
+This directory contains the production-target native Kotlin + Jetpack Compose application. It is
+separate from the React/Figma prototype and static references at the repository root.
 
-For the classroom demo, setup commands, demo flow and verification
-evidence, see [`../docs/COLLEGE_PROJECT_HANDOFF.md`](../docs/COLLEGE_PROJECT_HANDOFF.md).
-Broader production/release preparation is tracked in
+> [!NOTE]
+> **Current evaluation build:** Passkey Compass **1.0.2** (version code **4**). The owner-signed
+> build is prepared for academic evaluation on Android 11 (API 30) or newer. Public distribution
+> and independent security review remain pending.
+
+## Project boundary
+
+This is the only directory used for production Android implementation. The root web project,
+`passkey-compass-ui-reference/` and `passkey-compass-prototype-demo/` are retained for visual
+comparison, copy review and safe demonstrations. They do not provide the native vault's security
+boundary and must contain synthetic data only.
+
+For the classroom demo, setup commands, demo flow and verification evidence, see
+[`../docs/COLLEGE_PROJECT_HANDOFF.md`](../docs/COLLEGE_PROJECT_HANDOFF.md). Broader
+production/release preparation is tracked in
 [`../docs/COMPLETION_CHECKLIST.md`](../docs/COMPLETION_CHECKLIST.md); publication is deferred.
 
-## Current scope
+## Contents
 
-**2026-10-12 P27:** owner-signed **1.0.2 (version code4)** is installed in place on Samsung.
+- [Current scope](#current-verified-scope)
+- [Required local tools](#required-local-tools)
+- [Configure the SDK](#configure-the-sdk)
+- [Build the native app](#build-the-native-app)
+- [Run on an emulator or connected phone](#run-on-an-emulator-or-connected-phone)
+- [First-run behavior](#first-run-behavior)
+- [Recovery kit and backup verification](#recovery-kit-and-backup-verification)
+- [Recovery readiness and retained storage](#recovery-readiness-and-retained-storage)
+- [Sample-only practice recovery](#sample-only-practice-recovery)
+- [Verification checkpoint](#verification-checkpoint-2026-10-06)
+- [Preview the retained web prototype](#what-can-be-previewed-immediately-in-this-workspace)
+
+## Current verified scope
+
+**2026-10-12 — P27:** Owner-signed **1.0.2 (version code 4)** is installed in place on Samsung.
 Backup creation has explicit cancellation with late-key suppression and partial-file guidance.
-About shows the installed version; privacy and publishing/support copy are updated. App JVM68/68,
-tooling30/30, lint0/0, seven focused API35 cases and signed artifact/advisory checks pass.
+About shows the installed version; privacy and publishing/support copy are updated. App JVM
+68/68, tooling 30/30, lint 0/0, seven focused API 35 cases and signed artifact/advisory checks
+pass.
 See the [handoff](../docs/RELEASE_HANDOFF.md) and [publishing package](../docs/PUBLISHING_PACKAGE.md).
 
-**Earlier P26 1.0.1 baseline:**
+**Earlier P26 — 1.0.1 baseline:**
 Password Copy/recovery Clear feedback is truthful, failed writes preserve cleanup, and expired
-ownership retries on focus. App JVM66/66, Python30/30, lint and signed artifact/advisory checks
-pass. Eight distinct targeted UI/platform cases pass across Samsung/API35; see section58 and
+ownership retries on focus. App JVM 66/66, Python 30/30, lint and signed artifact/advisory checks
+pass. Eight distinct targeted UI/platform cases pass across Samsung/API 35; see section 58 and
 [`RELEASE_HANDOFF.md`](../docs/RELEASE_HANDOFF.md) for current delivery and precise scope.
 
-**Earlier P25 1.0.0 baseline:** Default27-case
-and authenticated5-case suites pass on API30/API35/Samsung; owner-signed split updates preserve
-vault data on API30/API35. Physical recovery/process/Copy/2x layout and owner-reported TalkBack
-acceptance are recorded. Python28/28, lint0/0, signatures and artifact/advisory checks pass;
+**Earlier P25 — 1.0.0 baseline:** Default 27-case and authenticated 5-case suites pass on
+API 30/API 35/Samsung; owner-signed split updates preserve
+vault data on API 30/API 35. Physical recovery/process/Copy/2x layout and owner-reported TalkBack
+acceptance are recorded. Python 28/28, lint 0/0, signatures and artifact/advisory checks pass;
 156 JVM evidence remains green. See [`RELEASE_HANDOFF.md`](../docs/RELEASE_HANDOFF.md) for the
 APK/AAB, protected signing helper and precise remaining public-distribution gates.
 
 Earlier P25 checks pass: 156 JVM tests, 18 Python tests, lint 0/0, 27 default cases on
-each of API37/Samsung API33, five authenticated API37 graph cases, and selected real SAF/
+each of API 37/Samsung API 33, five authenticated API 37 graph cases, and selected real SAF/
 Copy/process-restart cases. Exact 640×288dp/2x generator and keyboard actions now pass.
 The detailed checklist distinguishes these scopes from remaining release gates.
 
@@ -66,7 +94,7 @@ Install/configure:
 - Android SDK Platform 37.2 (the current dependencies require compile SDK 37)
 - Android SDK Build-Tools 36.0.0
 - Android SDK Platform-Tools (`adb`)
-- An Android 11/API 30 or newer emulator/device
+- An Android 11 (API 30) or newer emulator/device
 - JDK 17
 - Java 25 for the Gradle daemon criteria in `gradle/gradle-daemon-jvm.properties`
 
@@ -77,7 +105,8 @@ checksum, AGP 9.4.1 and Kotlin 2.4.21. Compile/target SDK are 37; minimum SDK is
 ./gradlew --version
 ```
 
-The required local JDK 17 and Android SDK are now installed on the current machine. The project-local `local.properties` points at the SDK and is ignored; do not commit it.
+The required local JDK 17 and Android SDK are now installed on the current machine. The
+project-local `local.properties` points at the SDK and is ignored; do not commit it.
 
 ## Configure the SDK
 
@@ -356,7 +385,7 @@ interval remains contaminated by unexpected built-in touchscreen callbacks.
 Earlier credential comparison evidence below belongs to section 24 and was not
 rerun in this slice. Sections 25/26 and WORK_PROGRESS record exact baseline/new physical scopes.
 
-Earlier section-24 combined checkpoint, from this directory using JDK17:
+Earlier section-24 combined checkpoint, from this directory using JDK 17:
 
 ```sh
 ./gradlew :domain:test :core:test :data:testDebugUnitTest \
@@ -376,7 +405,7 @@ making 24 distinct Android cases in this verified scope. The same four passed on
 API37 (59.961s) with optional Google background services disabled only in that AVD.
 Changed app suites reran; unchanged domain/core/data suites were up-to-date.
 Packaged release verifier also passed (131 resolved runtime components with license
-metadata, policies/notices and 16KB native alignment). Partial-signing/required-signature
+metadata, policies/notices and 16 KB native alignment). Partial-signing/required-signature
 negative checks correctly rejected incomplete/unsigned inputs. Failure-injection
 tests cover restore, local-write and cleanup checkpoints, uncertain publication,
 revocation and metadata fsync retry. VM tests cover replacement/key re-entry,

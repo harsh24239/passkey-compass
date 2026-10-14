@@ -1,11 +1,17 @@
 # Passkey Compass UI extraction — completion record
 
-> Historical extraction checkpoint. Native development subsequently started;
-> use the latest verified checkpoint in `PROJECT_CONTEXT.md` for current status.
+> [!NOTE]
+> Historical extraction checkpoint. Native development subsequently started; use the latest
+> verified checkpoint in [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) for current status.
 
-The approved extraction step is complete. Production Android implementation has **not** started.
+The approved extraction step is complete. Production Android implementation has since started in
+[`passkey-compass-android/`](../passkey-compass-android/).
 
-## Folders created
+This record documents the design-preservation deliverable, not the security status of the native
+application. Use [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) for the current implementation map and
+[`WORK_PROGRESS.md`](WORK_PROGRESS.md) for dated verification history.
+
+## Extracted folders
 
 ```text
 passkey-compass-figma-original/       Unchanged archive of the supplied export source/config/assets
@@ -35,7 +41,7 @@ Synthetic sample values remain only in clearly labeled fixtures so filled/error/
 - Figma deployment helpers, Figma site metadata, OS metadata, installed dependencies, harness state, and the decorative moderator/browser-phone frame were excluded from the clean reference.
 - The runnable demo keeps its prototype controller and fake flows, but is isolated under `passkey-compass-prototype-demo/` and has a strong fake-only warning.
 
-## Verification
+## Verification record
 
 - `node tools/extract-ui-reference.mjs` — passed; 22 screens, 6 dialog modules / 7 types, 13 controls, and 35 icons extracted.
 - `node tools/render-ui-reference.mjs` — passed; 72 static pages rendered.
@@ -46,7 +52,7 @@ Synthetic sample values remain only in clearly labeled fixtures so filled/error/
 - Headless Chrome smoke check: passed for the catalog and welcome preview; a 1200×1000 screenshot was generated outside the project and visually inspected.
 - No interactive prototype browser walkthrough was performed. No Android build/security test was performed.
 
-## Still blocked / not implemented
+## Historical gaps at extraction time
 
 - Native Kotlin/Compose application.
 - Android Keystore, BiometricPrompt, Room/SQLCipher, SAF, encrypted backup format, and crash-safe restore.

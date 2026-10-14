@@ -1,12 +1,26 @@
 # Passkey Compass — Figma export audit and proposed Android architecture
 
+> [!NOTE]
 > Historical pre-implementation audit. Its blocked/missing lists describe the
 > original export, not today's Android source. Current status is maintained in
 > the latest verified checkpoint in `PROJECT_CONTEXT.md`.
 
-**Status: analysis for approval; not a production implementation or security certification.**
+**Status:** Historical analysis for approval; not a production implementation or security
+certification.
 
-Inspected workspace: `/Users/harshkumar/Desktop/Passkey Compass Prototype (Copy)`.
+## Contents
+
+- [Executive assessment](#executive-assessment)
+- [Preservation and extraction scope](#3-preserve--material-to-keep)
+- [Prototype architecture and limitations](#9-current-prototype-architecture)
+- [Proposed Android and security architecture](#11-proposed-production-android-architecture)
+- [Backup and recovery design](#14-backup-architecture)
+- [Migration plan and approval gates](#18-migration-plan-and-approval-gates)
+- [Testing strategy](#20-testing-strategy-and-checks-performed)
+- [Approval requested](#approval-requested)
+
+Inspected source: the archived Figma prototype export preserved in
+`passkey-compass-figma-original/`.
 
 No prototype source, asset, dependency manifest, or configuration was edited. Nothing was deleted, renamed, or moved. No Android application was created. The clean extraction described below has now been performed in separate folders; see `docs/UI_EXTRACTION_COMPLETION.md`. This report is a new documentation file. Temporary inspection images and web-build output were written under `/tmp`, not into application source.
 
@@ -45,7 +59,10 @@ Inspection covered:
 - All screen switch branches, overlay branches, state definitions, navigation guards, simulated backup/restore actions, and reusable components.
 - Searches for persistence/network/cryptographic APIs, study variants, and auto-lock behavior.
 
-Dependency internals in `node_modules/` were not individually audited. Image inspection is not a transcription of every tiny label in the large diagrams. No Git repository is present, so this is a workspace snapshot review, not a comparison against version history.
+Dependency internals in `node_modules/` were not individually audited. Image inspection is not a
+transcription of every tiny label in the large diagrams. At the time of this inspection, the
+source was a workspace snapshot without Git history, so the report was not a comparison against
+version history.
 
 ## 2. Folder/file inventory
 
@@ -102,7 +119,7 @@ Other inventory facts:
 - Installed runtime packages: React 19.2.4, React DOM 19.2.4, React Router 7.18.4, Lucide React 1.49.0.
 - Installed build/type tooling: Vite 8.0.5, TypeScript 5.9.3, Tailwind 4.2.2, its Vite plugin, React Vite plugin 6.0.1, oxfmt 0.2.0, and Node/React type packages.
 
-## 3. KEEP — material to preserve
+## 3. Preserve — material to keep
 
 ### Preserve unchanged in an original-export archive
 
@@ -127,7 +144,7 @@ Other inventory facts:
 - Explicitly fake fixtures needed to show filled/empty/error screen states.
 - React, React DOM, React Router, Lucide React, and the existing build/style tools if that demo is retained. All four declared runtime dependencies are used; there is no evidence that a declared runtime package can simply be removed without adaptation.
 
-## 4. REMOVE — proposed exclusions, not deletions performed
+## 4. Exclude — proposed exclusions, not deletions performed
 
 “REMOVE” means **exclude from the clean UI reference and Android deliverable**, while retaining the original archive unless deletion is separately approved.
 
@@ -146,7 +163,7 @@ Other inventory facts:
 
 Do not remove `.figma/make/site.json` in isolation while leaving the current Vite configuration unchanged: the configuration imports it and would break.
 
-## 5. REVIEW / MODIFY — work that needs deliberate handling
+## 5. Review and modify — work requiring deliberate handling
 
 - **`src/app/App.tsx`:** separate screen presentation, common controls, reference fixtures, and demo controller only in a new reference copy. Preserve the original. Splitting this monolith is not a mechanical deletion task because layout, copy, navigation, and state are interwoven.
 - **Historical references:** current source and older screenshots differ. Use current source as the working visual baseline; keep older variants labeled historical. Do not merge conflicting flows silently.
@@ -708,7 +725,7 @@ Require evidence for recovery/data-loss tests, cryptographic review, dependency/
 - User-selected providers may store ciphertext in cloud systems, retain old versions, expose metadata, lose availability, or require credentials that are themselves only in the lost vault. Warn about this circular recovery dependency.
 - SQLCipher/AEAD do not by themselves establish MASVS compliance, secure UX, supply-chain integrity, operational readiness, or audit certification.
 
-## 20. Testing strategy and checks actually performed
+## 20. Testing strategy and checks performed
 
 ### Actual checks in this inspection
 
@@ -727,14 +744,14 @@ Require evidence for recovery/data-loss tests, cryptographic review, dependency/
 
 ### Required test layers for the future app
 
-**Unit and property tests**
+#### Unit and property tests
 
 - CRUD validation, search, deletion, repository authorization, stale-backup revisions, navigation/session boundaries.
 - Password generator uses CSPRNG APIs and unbiased character selection; test empty option selection, length limits, distribution logic, and policy behavior. Statistical output tests alone do not prove randomness.
 - Known-answer/interoperability vectors for primitives/encoding/KDF wrappers; key-purpose separation and context binding; wrong key/epoch/vault context rejected.
 - Key-display lifecycle: no later redisplay, no persistence after confirmation, cancellation/process death handling, pending versus active epoch, rotation rollback.
 
-**Backup parser and recovery tests**
+#### Backup parser and recovery tests
 
 - Round-trip all fields including empty/Unicode/large-but-allowed values and explicitly versioned migrations.
 - Wrong recovery key, malformed words/checksum, capsule substitution, byte flips, header modification, unsupported version/suite, invalid file, empty input, truncated stream, reordered/duplicated frames, missing final tag, appended junk, excessive lengths/counts, duplicate IDs, overflow, and slow/untrusted providers.
@@ -743,28 +760,28 @@ Require evidence for recovery/data-loss tests, cryptographic review, dependency/
 - Same vault exported repeatedly uses independent fresh encryption state while remaining recoverable under the intended epoch.
 - Rotation invalidates old recovery material for new-epoch exports without pretending to revoke old copies.
 
-**Database and fault-injection tests**
+#### Database and fault-injection tests
 
 - Migrations never silently destroy vaults; inspect DB/WAL/journal/temp files with known synthetic secrets for plaintext leakage.
 - Kill/cancel at every setup/export/import/activation boundary; inject low storage, close/fsync failure, URI revocation, disconnected media, and Keystore errors.
 - Existing vault remains unchanged on all unsuccessful restores; activation never mixes old keys with a new database.
 - Concurrent edit/export yields one consistent snapshot; locked sessions cannot continue reading/writing after revocation.
 
-**Platform/device tests**
+#### Platform and device tests
 
 - Strong biometrics, credential fallback, absent hardware/enrollment, lockout/cancel, enrollment changes, secure-lock changes, key invalidation, reboot, reinstall, process death, rotation, multi-window, inactivity/background/screen-off.
 - Actual supported devices/Android versions, TEE/StrongBox combinations, and software-only policy handling; emulator tests do not prove hardware-backed behavior.
 - SAF local/USB/cloud providers, non-seekable streams, unavailable provider, duplicate name, provider delays, and readback limits.
 - Verify Android cloud-backup and device-transfer exclusions across supported OS/OEM combinations.
 
-**UI/accessibility/privacy tests**
+#### UI, accessibility and privacy tests
 
 - Compose screenshot tests against approved references; 360dp baseline, smaller/larger devices, tablets/foldables as supported, IME and system insets.
 - TalkBack, focus/reading order, 48dp touch targets, large text/display scaling, contrast, reduced motion, RTL if supported, visible errors and cancellation.
 - Secret masking/reveal policy, secure dialogs/task previews, clipboard race/timeout behavior, keyboard settings, no secret saved-state/nav arguments/logs.
 - Release manifest/dependency inspection and controlled traffic capture verify no app vault transmission; distinguish provider/browser traffic triggered by user actions.
 
-**Release verification**
+#### Release verification
 
 - Native dependencies/builds and 16 KiB page compatibility, reproducible pinned builds, SBOM/license notices, vulnerability scanning, signing/release configuration, no debug/demo shortcuts.
 - Trace requirements to applicable OWASP MASVS controls and MASTG tests. Commission independent security review and fix findings; do not substitute this architecture document for assessment.
@@ -775,24 +792,24 @@ Require evidence for recovery/data-loss tests, cryptographic review, dependency/
 
 These are design references, not evidence that the unimplemented app complies with them.
 
-- Android Keystore and authentication-bound keys: https://developer.android.com/privacy-and-security/keystore
-- Android biometric authentication: https://developer.android.com/identity/sign-in/biometric-auth
-- AndroidX BiometricPrompt source/API notes, including credential-backed cryptographic auth on Android 11+: https://raw.githubusercontent.com/androidx/androidx/androidx-main/biometric/biometric/src/main/java/androidx/biometric/BiometricPrompt.java
-- Android Storage Access Framework: https://developer.android.com/training/data-storage/shared/documents-files
-- Android backup and extraction rules: https://developer.android.com/identity/data/autobackup
-- Android sensitive clipboard guidance: https://developer.android.com/privacy-and-security/risks/secure-clipboard-handling
-- Android secure-window limitations: https://developer.android.com/security/fraud-prevention/activities
-- Compose saved-state behavior: https://developer.android.com/develop/ui/compose/state-saving
-- SQLCipher security design, WAL/journal/temp-file caveats: https://www.zetetic.net/sqlcipher/design/
-- Current SQLCipher Android integration: https://github.com/sqlcipher/sqlcipher-android
-- libsodium authenticated streams: https://doc.libsodium.org/doc/secret-key_cryptography/secretstream
-- libsodium XChaCha20-Poly1305: https://libsodium.gitbook.io/doc/secret-key_cryptography/aead/chacha20-poly1305/xchacha20-poly1305_construction.md
-- libsodium HKDF: https://libsodium.gitbook.io/doc/key_derivation/hkdf
-- BIP-39 entropy/mnemonic encoding specification and caveats: https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
-- OWASP MASVS: https://mas.owasp.org/MASVS/
-- OWASP MASTG: https://mas.owasp.org/MASTG/
-- OWASP cryptographic biometric binding: https://raw.githubusercontent.com/OWASP/mastg/master/best-practices/MASTG-BEST-0036.md
-- OWASP sensitive-data backup exclusions: https://raw.githubusercontent.com/OWASP/mastg/master/best-practices/MASTG-BEST-0004.md
+- [Android Keystore and authentication-bound keys](https://developer.android.com/privacy-and-security/keystore)
+- [Android biometric authentication](https://developer.android.com/identity/sign-in/biometric-auth)
+- [AndroidX BiometricPrompt source/API notes](https://raw.githubusercontent.com/androidx/androidx/androidx-main/biometric/biometric/src/main/java/androidx/biometric/BiometricPrompt.java), including credential-backed cryptographic auth on Android 11+
+- [Android Storage Access Framework](https://developer.android.com/training/data-storage/shared/documents-files)
+- [Android backup and extraction rules](https://developer.android.com/identity/data/autobackup)
+- [Android sensitive clipboard guidance](https://developer.android.com/privacy-and-security/risks/secure-clipboard-handling)
+- [Android secure-window limitations](https://developer.android.com/security/fraud-prevention/activities)
+- [Compose saved-state behavior](https://developer.android.com/develop/ui/compose/state-saving)
+- [SQLCipher security design](https://www.zetetic.net/sqlcipher/design/), including WAL/journal/temp-file caveats
+- [Current SQLCipher Android integration](https://github.com/sqlcipher/sqlcipher-android)
+- [libsodium authenticated streams](https://doc.libsodium.org/doc/secret-key_cryptography/secretstream)
+- [libsodium XChaCha20-Poly1305](https://libsodium.gitbook.io/doc/secret-key_cryptography/aead/chacha20-poly1305/xchacha20-poly1305_construction.md)
+- [libsodium HKDF](https://libsodium.gitbook.io/doc/key_derivation/hkdf)
+- [BIP-39 entropy/mnemonic encoding specification and caveats](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki)
+- [OWASP MASVS](https://mas.owasp.org/MASVS/)
+- [OWASP MASTG](https://mas.owasp.org/MASTG/)
+- [OWASP cryptographic biometric binding](https://raw.githubusercontent.com/OWASP/mastg/master/best-practices/MASTG-BEST-0036.md)
+- [OWASP sensitive-data backup exclusions](https://raw.githubusercontent.com/OWASP/mastg/master/best-practices/MASTG-BEST-0004.md)
 
 ## Approval requested
 
@@ -803,4 +820,7 @@ These are design references, not evidence that the unimplemented app complies wi
 5. Should recovery preserve the 12-word / 128-bit random-secret UX, or move to a longer 256-bit representation? Confirm the no-recovery-key-clipboard recommendation.
 6. Is Android 11+ acceptable as the provisional minimum, with strong biometric/device-credential support and reviewed hardware-key fallback policy?
 
-**Extraction is complete. Production implementation remains blocked until the native architecture and security design are approved.**
+**Historical conclusion:** extraction was complete, and production implementation was blocked
+until the native architecture and security design were approved. The native application now
+exists in `passkey-compass-android/`; consult [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md) and
+[`WORK_PROGRESS.md`](WORK_PROGRESS.md) for current implementation and verification status.

@@ -1,10 +1,17 @@
 # Passkey Compass — publishing copy and owner inputs
 
-Prepared 2026-10-12 for the native Android app. This package is ready for publisher review;
-it does not mean a store listing has been created or submitted. App implementation and signed
-delivery are tracked in `RELEASE_HANDOFF.md`, separately from publishing prerequisites below.
+> [!NOTE]
+> Prepared on 2026-10-12 for the native Android app. This package is ready for publisher review;
+> it does not mean that a store listing has been created or submitted.
 
-## Listing copy
+App implementation and signed delivery are tracked in [`RELEASE_HANDOFF.md`](RELEASE_HANDOFF.md),
+separately from the publishing prerequisites below.
+
+This document is a prepared input package for a publisher or professor. It is not a live store
+listing, privacy-policy publication or approval record. Replace owner placeholders with verified
+publisher information before submitting anything to a store.
+
+## Store listing copy
 
 **App name:** Passkey Compass
 
@@ -51,7 +58,7 @@ developer crash-report upload is included in this build.
 
 ## Privacy and support content
 
-- Policy source: `passkey-compass-android/app/src/main/assets/privacy.txt`. This same text is
+- **Policy source:** `passkey-compass-android/app/src/main/assets/privacy.txt`. The same text is
   available offline under **Privacy and open-source notices**. The installed version is shown there.
 - Before publishing that policy, add the actual publisher's identity, public privacy contact
   and effective date, then host it on a publicly accessible HTTPS page.
@@ -95,7 +102,7 @@ cannot guarantee removal from clipboard history, other apps or a stopped process
 
 ## Facts for publisher-completed store forms
 
-- Package ID: `com.passkeycompass`; minimum Android API30; target SDK37 in the current build.
+- **Package ID:** `com.passkeycompass`; minimum Android API 30; target SDK 37 in the current build.
 - The app has no account registration, sign-in credentials for a reviewer or account-deletion
   website requirement arising from an app-owned account. Local vault erasure is in Settings.
 - Authentication is delegated to Android; the app does not receive PINs, passwords or biometric
@@ -110,7 +117,7 @@ cannot guarantee removal from clipboard history, other apps or a stopped process
 - App screenshots are intentionally blocked. Use only an isolated synthetic fixture for approved
   listing artwork; do not weaken the release's secure-window policy to capture user data.
 
-## Inputs that require the owner or an external party
+## Inputs required from the owner or an external party
 
 1. Public publisher name, support/privacy contact and the HTTPS hosting destination.
 2. App-source license/copyright choice and approved listing/content-rating/Data Safety answers.

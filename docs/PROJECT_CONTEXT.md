@@ -9,27 +9,27 @@ execution log. Update it immediately at phase start, after implementation, and
 after verification or a blocker. Keep architecture/security context in this file
 aligned with material changes; preserve historical checkpoint evidence.
 
-> **Latest checkpoint: section59 (2026-10-12 signed1.0.2 update).** Backup creation cancellation,
-> installed-version display and privacy/publishing materials are complete. App JVM68/68,
-> tooling30/30, seven targeted API35 cases and signed artifact checks pass. Samsung code4
+> **Latest verified product checkpoint: section 59 (2026-10-12, signed 1.0.2 update).** Backup creation cancellation,
+> installed-version display and privacy/publishing materials are complete. App JVM 68/68,
+> tooling 30/30, seven targeted API 35 cases and signed artifact checks pass. Samsung code 4
 > update retains original UID/install identity. See the work log and current release handoff.
 >
-> **Prior checkpoint: section 58 (2026-10-12 signed 1.0.1 update).** Clipboard success/failure
+> **Prior checkpoint: section 58 (2026-10-12, signed 1.0.1 update).** Clipboard success/failure
 > feedback and failed-write cleanup are fixed. 66 app JVM tests and eight distinct targeted
-> UI/platform cases across Samsung/API35 pass; Python30/30, lint and signed artifact/advisory
-> checks pass. Same-key code3 is installed on Samsung with its original UID/install identity.
+> UI/platform cases across Samsung/API 35 pass; Python 30/30, lint and signed artifact/advisory
+> checks pass. Same-key code 3 is installed on Samsung with its original UID/install identity.
 > See `WORK_PROGRESS.md` for exact scope and the interrupted Samsung expiry attempt.
 >
-> **Prior checkpoint: section 57 (2026-10-12 signed 1.0.0 handoff).** The owner-signed,
-> minified version2 app is installed on Samsung. API30/API35/Samsung default27-case and
+> **Prior checkpoint: section 57 (2026-10-12, signed 1.0.0 handoff).** The owner-signed,
+> minified version 2 app is installed on Samsung. API 30/API 35/Samsung default 27-case and
 > authenticated five-case suites pass, as do owner-signed install/update checks on API30/API35.
 > Physical SAF/Copy/key-loss/process restart, 2x layouts and owner-reported TalkBack acceptance
-> are recorded. Python tooling28/28, lint0/0, signature/artifact and131-component advisory
+> are recorded. Python tooling 28/28, lint 0/0, signature/artifact and 131-component advisory
 > checks pass. `RELEASE_HANDOFF.md` contains artifact/signing paths; external review and
 > public-distribution gates remain in `COMPLETION_CHECKLIST.md`.
 >
-> **Earlier section56 checkpoint:** target SDK37,
-> Gradle9.8.1/Kotlin2.4.21/Tink1.23.0, current 156-JVM evidence, lint 0/0 and unsigned
+> **Earlier section 56 checkpoint:** target SDK 37,
+> Gradle 9.8.1/Kotlin 2.4.21/Tink 1.23.0, current 156-JVM evidence, lint 0/0 and unsigned
 > artifact/advisory checks pass. Explicit Lock now clears app-owned clipboard content.
 > Keyboard-aware shell layout and a scrolling generator heading pass the exact
 > 640×288dp/2x emulator fixture; the complete authenticated five-case API37 graph passes.
@@ -135,8 +135,21 @@ aligned with material changes; preserve historical checkpoint evidence.
 > publishing inputs. The 2026-10-10 Samsung scope additionally verifies the focused SAF
 > restore and P17 fresh-auth local erase/UI boundary; recovery-key cross-app paste is now
 > verified on hardware in section 49, including the actual recovery-screen Copy action;
-> section 48 retains API35 clipboard evidence. No numeric completion percentage is maintained because these are evidence gates
+> section 48 retains API 35 clipboard evidence. No numeric completion percentage is maintained
+> because these are evidence gates
 > rather than equivalent implementation tasks.
+
+## Quick navigation
+
+- [Product identity and security model](#1-product-identity-and-non-negotiable-security-model)
+- [Repository map](#2-repository-map)
+- [Native Android stack and build configuration](#5-native-android-stack-and-build-configuration)
+- [Native source map](#6-native-source-map)
+- [Required production architecture](#8-required-production-architecture-direction)
+- [Security design](#9-security-design-to-preserve)
+- [Verification history](#11-verification-history)
+- [Safe continuation instructions](#12-safe-continuation-instructions-for-future-models)
+- [Latest implementation and verification sections](#59-p27--recovery-cancellation-and-102-completion-delivery-2026-10-12)
 
 ## 1. Product identity and non-negotiable security model
 
@@ -197,7 +210,9 @@ tools/                            Web/reference extraction and rendering scripts
 node_modules/                     Installed web dependencies; generated, not source
 ```
 
-There is currently no `.git` directory in the workspace, so there is no commit history available for determining prior stopping points.
+The workspace is tracked in Git and has a local commit history. Use `git status`, `git log` and
+`git remote -v` to inspect the current working state and publication destination; do not treat a
+local commit or configured remote as proof that the source or release has been published.
 
 ### Workspace cleanup
 
@@ -276,7 +291,7 @@ Current declared platform configuration:
 - `compileSdk = 37`
 - `targetSdk = 37`
 - Java/Kotlin target: 17
-- Version: `1.0.0`, version code2 (explicit Gradle overrides supported)
+- Version: `1.0.2`, version code 4 (explicit Gradle overrides supported)
 - Release minification: enabled
 - Release resource shrinking: enabled; unsigned by default, optional external signing
 - Debug application suffix: `.debug`
@@ -473,7 +488,7 @@ Current security limitations:
      leak proof or coverage of all restore/ceremony interruption states.
 - Configurable foreground inactivity auto-lock uses a persisted non-sensitive policy;
   its real one-minute monitor passed on controlled API35 and physical Samsung API33.
-   The vivo API36 interval remains input-contaminated; section27 records process death.
+    The vivo API 36 interval remains input-contaminated; section 27 records process death.
 
 ### Domain
 
@@ -608,7 +623,7 @@ The manifest disables Android backup and points at modern and legacy exclusion r
 
 Launcher icon/roundIcon now use full-bleed adaptive vector background/foreground
 and an API33 monochrome variant; original branding bitmap remains. Samsung's actual
-PackageManager drawable rendering was checked in the section27 scope. Lint retains
+PackageManager drawable rendering was checked in the section 27 scope. Lint retains
 two resource warnings for the v26 fallback; no artwork redesign is pending.
 
 Release artifact checks decode the actual packaged exclusion resources and manifest,
@@ -1951,7 +1966,7 @@ remain Blocked; manual TalkBack/full sensitive graph/IME/device evidence remains
 - Manifest denies cleartext explicitly, excludes Android backup/transfer data and has
   only expected biometric/signature-self permission usage; no INTERNET/test host.
 - `tools/verify_release.py` decodes packaged manifest/resources, verifies notice and
-  inventory assets, reviewed exports, IME/orientation, 16KB native zip/ELF alignment,
+  inventory assets, reviewed exports, IME/orientation, 16 KB native zip/ELF alignment,
   artifact hashes and optional APK signature requirement. AAB check is structural/
   assets/ELF only; delivery APK/bundletool/signing/runtime evidence is still required.
 - Preparation/handoff: `RELEASE_PREPARATION.md`, `SECURITY_EVIDENCE.md`. They map
@@ -2419,7 +2434,7 @@ python3 tools/verify_release.py \
 - Debug lint **0 errors/16 warnings**; no suppressions. Includes obsolete v26
   qualifier and fallback-resource monochrome warning despite the API33 variant.
 - Packaged verifier **PASS**: reviewed permissions/components/offline/backup rules,
-  notices/inventory 131 components, APK zip/native 16KB and AAB structure/assets/ELF.
+  notices/inventory 131 components, APK zip/native 16 KB and AAB structure/assets/ELF.
   Signature false as expected for unsigned engineering output.
 - Normal debug packaged manifest and merged/release checks exclude verification
   Activity/probe/DocumentsProvider/testOnly. `:app:dependencyInsight --configuration
@@ -3069,7 +3084,7 @@ preview packaging passed; Samsung installation remains pending device reconnecti
 - Fresh `--rerun-tasks` build passed in **2m49s, all 221 tasks executed**: domain/core/
   data/app JVM suites, debug/test APK, minified/resource-shrunk unsigned release APK,
   unsigned AAB and lint. XML: **156 JVM tests**, zero failures/errors/skips (9/18/75/54).
-- Packaged manifest/backup exclusions/notices/runtime inventory and 16KB alignment
+- Packaged manifest/backup exclusions/notices/runtime inventory and 16 KB alignment
   verification passed with **131 runtime components**. Python transfer-boundary tests
   passed **6/6**. Lint: **0 errors, 8 warnings**; remaining KTX warning is on the
   checked synchronous preferences erase, alongside prior freshness/icon warnings.
@@ -3215,7 +3230,7 @@ preview packaging passed; Samsung installation remains pending device reconnecti
   pass 6/6.
 - Packaged verifier passes for application ID `com.passkeycompass`, version code 1,
   version name 1.0.0, 131 runtime components, explicit backup/cleartext policy, allowed
-  permissions/components and 16KB native alignment. Unsigned artifact hashes are recorded
+  permissions/components and 16 KB native alignment. Unsigned artifact hashes are recorded
   in `WORK_PROGRESS.md` and `app/build/reports/release-verification.json`.
 - No `PC_RELEASE_*` signing environment variables are present. No production keystore or
   signing secret was generated/read/stored. The unsigned APK/AAB cannot be uploaded to
@@ -3263,7 +3278,7 @@ preview packaging passed; Samsung installation remains pending device reconnecti
   criteria. `./gradlew testDebugUnitTest lintDebug assembleDebug assembleRelease
   bundleRelease --no-daemon` passed in 1m46s. Lint remains 0 errors/8 warnings.
 - `python3 -m unittest discover -s tools -p 'test_*.py'` passed 6/6. The packaged
-  verifier passed with 131 runtime components, explicit backup/cleartext policy and 16KB
+  verifier passed with 131 runtime components, explicit backup/cleartext policy and 16 KB
   native alignment. The current unversioned unsigned artifact hashes are recorded in
   `app/build/reports/release-verification.json`.
 - No top-level project `LICENSE`, `.github/` workflow directory or `CONTRIBUTING.md` was
@@ -3368,12 +3383,11 @@ matrix remains open. Exact failures, fixture corrections and executions are in `
 - Samsung authenticated2x portrait/landscape IME/layout checks pass23.553s/21.586s. Owner reports
   signed-app TalkBack acceptance for setup/account/detail/show-hide/Recovery sample/Settings;
   broader real-backup TalkBack remains a separate gate. Original display/accessibility settings restored.
-- User authorized a permanent RSA4096 signing identity. Keystore is outside source at
-  `~/Library/Application Support/Passkey Compass/signing/release.p12`; password is only in macOS
-  Keychain service `com.passkeycompass.release-signing`. Directory0700/keystore0600. Public
-  certificate SHA-256: `c571cfa3c361fefb344b18875f6bbae891d6d8052309181b596b4863156a1305`.
-  `tools/release_signing.py` refuses replacement and supplies secrets via env/stdin, disables
-  Gradle configuration cache and never creates an on-disk password file.
+- User authorized a permanent RSA4096 signing identity stored outside source and protected by the
+  owner's credential manager. Exact paths, credential-manager identifiers and certificate
+  fingerprints are intentionally omitted from tracked documentation. `tools/release_signing.py`
+  refuses replacement and supplies secrets via env/stdin, disables Gradle configuration cache and
+  never creates an on-disk password file.
 - `ReleaseDeliveryJourneyTest` drives the separate non-debuggable release through public
   accessibility, with allowlisted disposable emulators and expected version/certificate checks.
   It uses no release-side test hooks. Owner-signed v1→v2 split updates preserve the exact password

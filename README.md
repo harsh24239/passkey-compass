@@ -1,13 +1,42 @@
 # Passkey Compass
 
+**An offline-first Android password manager with user-controlled recovery.**
+
+[Evaluation guide](docs/COLLEGE_PROJECT_HANDOFF.md) ·
+[Android setup](passkey-compass-android/README.md) ·
+[Architecture](docs/PROJECT_CONTEXT.md#6-native-source-map) ·
+[Verification evidence](docs/SECURITY_EVIDENCE.md)
+
 Passkey Compass is a privacy-focused, offline-first Android password manager project.
 It keeps the active vault on the device, protects access with Android authentication, and
 supports encrypted portable recovery without a company account or server-held vault.
 
+> [!NOTE]
 > **Current evaluation build:** Passkey Compass **1.0.2** (version code **4**). The
 > owner-signed APK is prepared for academic evaluation and Android 11/API 30 or newer.
 > Public distribution and independent security review remain pending. See the
 > [release handoff](docs/RELEASE_HANDOFF.md) for the verified scope and artifact details.
+
+## Start here
+
+- **Evaluate the project:** start with the [academic overview and demonstration](docs/COLLEGE_PROJECT_HANDOFF.md).
+- **Build and run the Android app:** follow the [Android project README](passkey-compass-android/README.md).
+- **Prepare a classroom demonstration:** follow the [college project handoff](docs/COLLEGE_PROJECT_HANDOFF.md).
+- **Review the current checkpoint:** read [project context](docs/PROJECT_CONTEXT.md) and
+  [work progress](docs/WORK_PROGRESS.md).
+- **Understand release scope:** read the [release handoff](docs/RELEASE_HANDOFF.md) and
+  [completion checklist](docs/COMPLETION_CHECKLIST.md).
+
+## Project objective
+
+The project explores how a native Android application can separate everyday device authentication
+from portable vault recovery without relying on a developer-operated account or synchronization
+service. Its engineering focus is authenticated local storage, explicit backup/key handling,
+failure-aware restore and clear explanations of what recovery can—and cannot—provide.
+
+The submission includes the native application, retained design prototypes, architecture
+decisions and a dated verification record. It is an academic engineering project, not a claim of
+independently certified security or universal device compatibility.
 
 ## At a glance
 
@@ -22,7 +51,7 @@ supports encrypted portable recovery without a company account or server-held va
 - Passkey education and links to official guidance; the app does not create, store or manage
   passkeys.
 
-## Security model
+## Security boundary
 
 Passkey Compass separates local unlock from cross-device recovery:
 
@@ -55,14 +84,14 @@ Security-sensitive implementation and verification details are documented in
 
 ```text
 passkey-compass/
-├── passkey-compass-android/          # Production Kotlin/Compose Android application
-├── docs/                             # Architecture, verification and handoff documentation
-├── src/                              # Original React/Vite preview and interaction prototype
+├── passkey-compass-android/         # Native Kotlin/Compose Android application
+├── docs/                            # Architecture, verification and handoff documentation
+├── src/                             # Retained React/Vite interaction prototype
 ├── passkey-compass-ui-reference/    # Static visual and copy reference
 ├── passkey-compass-figma-original/  # Archived original Figma export
-├── passkey-compass-prototype-demo/  # Isolated fake-browser demonstration
-├── tools/                            # UI extraction and rendering utilities
-└── releases/                         # Local delivery artifacts; excluded from source history
+├── passkey-compass-prototype-demo/  # Isolated browser demonstration
+├── tools/                           # UI extraction and rendering utilities
+└── releases/                        # Local artifacts; excluded from source history
 ```
 
 ### Production application
@@ -90,7 +119,7 @@ provide production vault storage. Use only synthetic credentials in their fixtur
 
 - Android Studio or the included Gradle wrapper.
 - Android SDK Platform 37.2 and Build-Tools 36.0.0.
-- Android 11/API 30 or newer emulator or device.
+- Android 11 (API 30) or newer emulator or device.
 - JDK 17 for project compilation.
 - Java 25 for the current Gradle daemon criteria.
 - Python 3.11+ for release-verification tooling.
@@ -160,8 +189,8 @@ releases/PasskeyCompass-1.0.2/
 └── release-verification.json
 ```
 
-The APK is the appropriate artifact for classroom evaluation. It should be uploaded as a
-GitHub Release asset rather than committed to the source repository. Follow
+The APK is the appropriate artifact for classroom evaluation. Upload it as a GitHub Release
+asset rather than committing it to the source repository. Follow
 [`docs/EVALUATION_SUBMISSION.md`](docs/EVALUATION_SUBMISSION.md) for the one-source-of-truth
 repository layout, release upload procedure and professor quick start.
 
@@ -193,6 +222,12 @@ isolated runnable demo has its own setup and safety notes in
 - [Work progress](docs/WORK_PROGRESS.md) — phase history, exact checks, blockers and next actions.
 - [Completion checklist](docs/COMPLETION_CHECKLIST.md) — verified scope and remaining external gates.
 - [Security evidence](docs/SECURITY_EVIDENCE.md) — security-focused evidence and limitations.
+- [Architecture decisions](docs/architecture/) — accepted decisions and their trade-offs.
+- [Documentation guide](docs/DOCUMENTATION_GUIDE.md) — Markdown tools, preview and review conventions.
+
+The [original design audit](docs/FIGMA_AUDIT_AND_ANDROID_PLAN.md) and
+[UI extraction record](docs/UI_EXTRACTION_COMPLETION.md) are historical documents, not current
+implementation specifications. Dated development entries preserve earlier failures and results.
 
 ## Current release status
 
@@ -215,3 +250,11 @@ inputs such as hosted privacy/support pages. See the
 - Do not treat the web preview or static reference as a secure password manager.
 - Review the release and security documentation before changing cryptography, authentication,
   backup, restore or sensitive-storage behavior.
+
+## Licensing and attribution
+
+Third-party notices are packaged with the Android app and described in the
+[release preparation guide](docs/RELEASE_PREPARATION.md#dependencies-and-notices).
+An application-source license has not yet been selected. Repository availability does not
+itself grant an open-source license; resolve license and asset-provenance requirements before
+redistribution.

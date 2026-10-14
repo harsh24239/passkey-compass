@@ -1,5 +1,10 @@
 # ADR-005: Sample-only practice recovery without production capabilities
 
+## Status
+
+Accepted and implemented for the optional native walkthrough. It is intentionally isolated from
+the production vault, readiness metadata and restore activation.
+
 ## Decision
 
 Provide an optional native Recovery walkthrough using a newly encrypted in-memory

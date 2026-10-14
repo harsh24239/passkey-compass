@@ -1,8 +1,8 @@
-# ADR-007 — Supply Keystore AAD after operation authentication
+# ADR-007: Supply Keystore AAD after operation authentication
 
 **Date:** 2026-10-05  
-**Status:** Accepted — implementation/API35 and constrained API37 scope verified;
-see PROJECT_CONTEXT.md section 24 and WORK_PROGRESS.md
+**Status:** Accepted — implementation/API 35 and constrained API 37 scope verified. See
+[`PROJECT_CONTEXT.md`](../PROJECT_CONTEXT.md), section 24, and [`WORK_PROGRESS.md`](../WORK_PROGRESS.md).
 
 ## Finding
 

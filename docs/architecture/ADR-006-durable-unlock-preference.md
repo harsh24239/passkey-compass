@@ -1,7 +1,7 @@
-# ADR-006 — Durable preferred prompt with compatible device-key policy
+# ADR-006: Durable preferred prompt with compatible device-key policy
 
 **Date:** 2026-10-04  
-**Status:** Accepted — implementation verification recorded in WORK_PROGRESS.md
+**Status:** Accepted — implementation verification is recorded in [`WORK_PROGRESS.md`](../WORK_PROGRESS.md).
 
 ## Decision
 

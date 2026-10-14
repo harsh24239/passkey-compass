@@ -1,8 +1,13 @@
 # Passkey Compass — clean UI/UX reference
 
-This folder is the extracted visual and interaction reference from the Figma Make export. It is **not** the production password manager and contains no native Android implementation.
+This folder is the extracted visual and interaction reference from the Figma Make export. It is
+**not** the production password manager and contains no native Android implementation.
 
-## What is here
+> [!NOTE]
+> The catalog is intentionally static and safe for visual review. Its fixtures are synthetic and
+> its controls do not implement vault, authentication, storage or backup behavior.
+
+## Contents
 
 - `index.html` — offline static catalog of 22 screen identifiers and 72 representative screen/state/dialog fixtures.
 - `components.html` — static component sheet for buttons, fields, callouts, progress, toggles, recovery-key states, and related controls.
@@ -30,7 +35,7 @@ The two unrelated BitePass files were excluded from this folder and remain in th
 
 The original export remains at the project root. An unchanged archive is at `../passkey-compass-figma-original/`. The separate runnable simulator is at `../passkey-compass-prototype-demo/`.
 
-## Open in a browser
+## Open the catalog
 
 The catalog uses relative CSS, font, image, and HTML links and can be opened directly as `index.html`. A local static server is more reliable across browsers:
 
@@ -39,9 +44,15 @@ python3 -m http.server 8899
 # open http://localhost:8899/passkey-compass-ui-reference/
 ```
 
-No network request is needed by the catalog after the included font files are present. There is no script tag, analytics, backend, file picker, browser storage, authentication, encryption, or production vault in this folder.
+No network request is needed by the catalog after the included font files are present. There is no
+script tag, analytics, backend, file picker, browser storage, authentication, encryption or
+production vault in this folder.
 
-## Reference-only security warning
+For an evaluator, open `index.html` first, then review `components.html`, the screen/state
+fixtures and `copy/navigation.md`. The catalog is intentionally inert: visual similarity does
+not imply that a control performs the corresponding native Android operation.
+
+## Reference-only safety boundary
 
 `fixtures/default-state.json` includes synthetic sample account values and a synthetic sample recovery phrase so that the UI states can be displayed. These values are not protected. Never replace them with real credentials or recovery material, and never copy this fixture/controller approach into the production application.
 
@@ -58,7 +69,7 @@ The current export contains a recovery companion and practice walkthrough but do
 - Icons were generated from the installed `lucide-react` package version recorded in `assets/icons/inventory.json`; see `assets/icons/LICENSE.txt`.
 - Review the logo's original ownership/provenance before redistribution in a production APK.
 
-## Rebuilding the static catalog
+## Rebuild the static catalog
 
 From the project root, after preserving the source archive:
 

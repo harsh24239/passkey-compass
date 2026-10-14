@@ -1,10 +1,13 @@
 # ADR-003: Checked-kit readiness and explicit retained-storage removal
 
-Implemented and JVM/build-verified; current evidence is in `../PROJECT_CONTEXT.md`,
-sections 20 and 36–39. Samsung Android SAF/process-lifecycle and backup-eligibility
-checks pass for the stated isolated scopes. Natural LMK/power-loss, full Android
-transfer/OEM behavior and independent review remain pending. Cancellation and
-local-write durability refinements are recorded in ADR-004.
+> [!NOTE]
+> Implemented and JVM/build-verified. Current evidence is in [`../PROJECT_CONTEXT.md`](../PROJECT_CONTEXT.md),
+> sections 20 and 36–39. Samsung Android SAF/process-lifecycle and backup-eligibility checks
+> pass for the stated isolated scopes.
+
+Natural LMK/power-loss behavior, full Android transfer/OEM behavior and independent review remain
+pending. Cancellation and local-write durability refinements are recorded in
+[`ADR-004`](ADR-004-local-write-durability.md).
 
 ## Readiness
 

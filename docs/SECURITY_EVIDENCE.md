@@ -1,34 +1,39 @@
 # Passkey Compass — security evidence and review handoff
 
-**Updated 2026-10-12; implementation evidence, not independent audit or MASVS certification.**
-Use [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md), accepted ADRs and the immutable
-execution history in [WORK_PROGRESS.md](WORK_PROGRESS.md) as the checkpoint source.
+> [!WARNING]
+> Updated 2026-10-12. This document contains implementation evidence; it is not an independent
+> audit and does not provide MASVS certification.
 
-**2026-10-12 recovery/update checkpoint (section59):** owner-signed1.0.2/code4 installed
-in place on Samsung. Backup creation cancellation is available during provider I/O; generation
-checks suppress a late key and owned buffers are cleared. A bounded non-cooperating synthetic
-provider test verifies cancellation UI/late completion. App JVM68/68, tooling30/30, seven focused
-API35 cases, lint and signed artifact/advisory checks pass. Other JVM tasks were up-to-date.
+Use [`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md), accepted ADRs and the immutable execution history
+in [`WORK_PROGRESS.md`](WORK_PROGRESS.md) as the checkpoint source.
+
+**2026-10-12 recovery/update checkpoint (section 59):** Owner-signed 1.0.2 (version code 4) is
+installed in place on Samsung. Backup creation cancellation is available during provider I/O;
+generation checks suppress a late key and owned buffers are cleared. A bounded non-cooperating
+synthetic provider test verifies cancellation UI/late completion. App JVM 68/68, tooling 30/30,
+seven focused API 35 cases, lint and signed artifact/advisory checks pass. Other JVM tasks were
+up to date.
 Actual minified release About/version readback and same-UID Samsung update/launch pass.
 Publication copy is prepared; it does not supply independent review or publisher approval.
 
-**Earlier 2026-10-12 clipboard/update checkpoint (section58):** owner-signed1.0.1/code3 installed
-in place on Samsung with original UID/install identity. Copy/Clear feedback is conditional
+**Earlier 2026-10-12 clipboard/update checkpoint (section 58):** Owner-signed 1.0.1 (version code 3)
+is installed in place on Samsung with the original UID/install identity. Copy/Clear feedback is conditional
 on platform confirmation; failed writes preserve cleanup, exceptions are contained and expired
-ownership retries on focus. Only non-secret ownership metadata is retained. App JVM66/66,
-Python30/30, two Samsung UI cases, five Samsung platform cases and one API35 expiry/replacement
+ownership retries on focus. Only non-secret ownership metadata is retained. App JVM 66/66,
+Python 30/30, two Samsung UI cases, five Samsung platform cases and one API35 expiry/replacement
 case pass; the interrupted physical expiry attempt remains in the log. Lint and same-key signed
 artifact/advisory checks pass; bundletool split installation/launch is a smoke check. Prior full
 device/authenticated matrices below are P25 evidence. No new independent audit is claimed.
 
-**Earlier 2026-10-12 signed-app checkpoint (section57):** owner-signed1.0.0/version2 installed on
-Samsung. Current default27/27 and authenticated5/5 pass on API30/API35/Samsung; applicable
-credential cases3/3 and4/4 pass on API30/API35. Physical SAF, recovery Copy/key-loss, controlled
+**Earlier 2026-10-12 signed-app checkpoint (section 57):** Owner-signed 1.0.0 (version code 2)
+was installed on Samsung. Current default 27/27 and authenticated 5/5 pass on API 30/API 35/Samsung;
+applicable credential cases 3/3 and 4/4 pass on API 30/API 35. Physical SAF, recovery Copy/key-loss, controlled
 foreground/background restart, 2x layouts and owner-reported signed-app TalkBack sample
-walkthrough pass. Same-certificate signed v1→v2 split updates preserve vault/password and
-require fresh authentication on both emulators. APK/AAB signatures, bundletool, lint0/0,
-28 Python tooling tests and131-component advisory scan pass;156 JVM evidence remains green.
-Permanent private signing material is outside source with its password in macOS Keychain.
+walkthrough pass. Same-certificate signed v1→v2 split updates preserve vault/password and require
+fresh authentication on both emulators. APK/AAB signatures, bundletool, lint 0/0, 28 Python
+tooling tests and a 131-component advisory scan pass; 156 JVM evidence remains green.
+Permanent private signing material is outside source and protected by the owner's credential
+manager; no private signing material is included in this evidence.
 Independent review, strong-biometric hardware and the broader external matrix remain open.
 See `RELEASE_HANDOFF.md` and `COMPLETION_CHECKLIST.md`; earlier entries retain their dates/scopes.
 
@@ -102,7 +107,7 @@ broader device/interruption evidence and independent assessment remain.
 
 ## Evidence by MASVS-oriented area
 
-### STORAGE / PRIVACY
+### Storage and privacy
 
 - `EncryptedVaultRepositoryTest`, `VaultSnapshotCodecTest`, readiness/maintenance/
   generation tests: bounds, tamper/truncation/trailing bytes, ciphertext privacy,
@@ -122,7 +127,7 @@ broader device/interruption evidence and independent assessment remain.
   debug package. Full Android/OEM backup-device-transfer runtime behavior remains
   pending; package eligibility is not a transfer/restore pass.
 
-### CRYPTO / AUTH
+### Cryptography and authentication
 
 - `AuthenticatedPayloadTest`, `VaultKeyEnvelopeTest`, recovery-key/HKDF/container/
   fixture tests exercise strict framing, RFC 5869 vectors and independent v1 fixture.
@@ -147,13 +152,13 @@ broader device/interruption evidence and independent assessment remain.
   process-death recheck and package backup exclusion also pass. Biometrics/enrollment/
   invalidation, natural LMK/power-loss, full Android transfer and broader provider/API/
   OEM/interruption work remain;
-  sections 25–32 define isolated-fixture and exact execution scopes. Section32's
+  sections 25–32 define isolated-fixture and exact execution scopes. Section 32's
   Samsung→vivo cross-device recovery passes in the isolated physical testOnly scope;
-  section33's Samsung synthetic key-loss check passes, while hardware biometric/
+  section 33's Samsung synthetic key-loss check passes, while hardware biometric/
   enrollment/invalidation execution remains separate because strong biometric
   capability is unavailable on that tablet.
 
-### PLATFORM / NETWORK / CODE
+### Platform, network and code
 
 - The launcher is the app's only unrestricted exported component; the AndroidX
   profile installer receiver is permission-protected by platform `DUMP`. Startup
@@ -169,7 +174,7 @@ broader device/interruption evidence and independent assessment remain.
   runtime configurations. Only `.verification` carries the DUMP-protected scalar/
   bundle/render/self-death probe and MANAGE_DOCUMENTS-protected synthetic provider.
 
-### DURABILITY / RECOVERY
+### Durability and recovery
 
 - Generation/local-write/readiness/cleanup JVM failure-injection tests cover
   pre-publication, atomic replacement, uncertain directory sync, revocation and retry.
@@ -190,16 +195,16 @@ broader device/interruption evidence and independent assessment remain.
   not establish cloud/provider or Android transfer behavior. Historical/retained
   backups remain valid for their own snapshots; cleanup is not physical erasure or
   external deletion.
-- Section28 adds six local transfer-boundary tests and two-device testOnly journeys.
-  Section32 records the completed Samsung→vivo source/receiver result. The host
+- Section 28 adds six local transfer-boundary tests and two-device testOnly journeys.
+  Section 32 records the completed Samsung→vivo source/receiver result. The host
   controller is explicitly key/credential-free and only transfers encrypted bytes/
   public receipt metadata.
-- Section29 bounds `BackupDocumentWriter` inputs before provider access and adds an
+- Section 29 bounds `BackupDocumentWriter` inputs before provider access and adds an
   instrumentation assertion that invalid empty/oversized inputs do not open a provider.
   The real-time staged cross-device fixture does not inspect UI hierarchy/key content;
-  section32 records its selected physical execution.
-- Section30 strengthens source/receiver completion assertions and owned cleanup in the
-  real-time fixture. Section32 confirms authenticated readiness/digests/counts/provider
+  Section 32 records its selected physical execution.
+- Section 30 strengthens source/receiver completion assertions and owned cleanup in the
+  real-time fixture. Section 32 confirms authenticated readiness/digests/counts/provider
   I/O, source-key absence, fresh target key and readiness reset on the selected
   Samsung→vivo journey. Broader provider/OEM/interruption matrices remain.
 

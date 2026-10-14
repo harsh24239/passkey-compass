@@ -1,8 +1,14 @@
 # Passkey Compass 1.0.2 — signed app handoff
 
-Date: 2026-10-12. Version code: **4**. Application ID: `com.passkeycompass`.
+> [!NOTE]
+> **Release:** 1.0.2 · **Version code:** 4 · **Application ID:** `com.passkeycompass`
+>
+> **Prepared:** 2026-10-12
 
-## Installable app
+This handoff describes the signed evaluation artifact and its verified scope. It is not an
+independent security audit or a Play Store approval.
+
+## Installable artifacts
 
 The owner-signed, minified app is installed as an in-place update on the Samsung API33
 tablet. Package metadata confirms the original UID and first-install time. The existing
@@ -23,7 +29,7 @@ AAB SHA-256: `c8f49fadc52c4588e8478e0c3d2b4c6e6895656b83038b222a5a4ac7584f5fbb`.
 
 The previous 1.0.0 and 1.0.1 delivery folders remain separate historical snapshots.
 
-## Changes in 1.0.2
+## Changes in version 1.0.2
 
 - Backup creation can be cancelled while a provider is saving. Control returns immediately;
   late completion cannot display a key or claim a successful kit. A notice explains cleanup
@@ -33,7 +39,7 @@ The previous 1.0.0 and 1.0.1 delivery folders remain separate historical snapsho
 - Listing description, support FAQ and factual publisher-form inputs are prepared in
   `PUBLISHING_PACKAGE.md` and included with the release.
 
-## Changes in 1.0.1
+## Changes in version 1.0.1
 
 - Password Copy reports success only after Android confirms the exact owned clip; failures
   show a retryable message. Recovery-key Clear also reports unconfirmed clearing truthfully.
@@ -44,14 +50,14 @@ The previous 1.0.0 and 1.0.1 delivery folders remain separate historical snapsho
 
 ## Verified scope
 
-- P27: 68/68 app JVM tests, 30/30 tooling tests, lint0/0. Unchanged core/domain/data test tasks
-  were up-to-date; all current JVM evidence totals170. Debug and deviceVerification APK/test
+- P27: 68/68 app JVM tests, 30/30 tooling tests and lint 0/0. Unchanged core/domain/data test
+  tasks were up to date; all current JVM evidence totals 170. Debug and deviceVerification APK/test
   packaging pass. The verification variant's existing hardware-info deprecation is non-fatal.
 - Seven API35 focused instrumentation cases pass (12.399s): delayed-save cancellation/no late key,
   public navigation/About, and five document-provider adapter cases. This is focused verification.
 - Current signed APK/AAB checks, same-certificate identity, bundletool validation/version/split
   installation and fresh 131-component advisory lookup pass. JAR notices remain as recorded below.
-- Actual minified release opens About and shows 1.0.2/code 4. Samsung same-UID code3→code4 update
+- Actual minified release opens About and shows version 1.0.2 (code 4). Samsung same-UID code 3→code 4 update
   and launch pass; original first-install time retained. User-vault contents were not inspected.
 
 ### Earlier 1.0.1 clipboard baseline (P26)
@@ -67,8 +73,8 @@ The previous 1.0.0 and 1.0.1 delivery folders remain separate historical snapsho
   validation/version metadata and signed split installation/launch pass. JAR verification emits
   self-signed/no-timestamp and JarInputStream manifest-order warnings; bundletool delivery succeeds.
 - Fresh exact-version OSV scan: 131 components, no known advisories. Packaged permissions,
-  offline/backup policy, license inventory and 16KB alignment checks pass.
-- Samsung same-UID/code2→code3 update and launch pass. Vault contents were not inspected.
+  offline/backup policy, license inventory and 16 KB alignment checks pass.
+- Samsung same-UID code 2→code 3 update and launch pass. Vault contents were not inspected.
 
 ### Earlier 1.0.0 baseline (P25)
 
@@ -85,23 +91,18 @@ The previous 1.0.0 and 1.0.1 delivery folders remain separate historical snapsho
 - 156 existing JVM tests remain green; final Gradle checks reused up-to-date JVM results.
   Final lint: zero errors/warnings. Python tooling: 28 passing tests.
 - APK signature, AAB JAR signature, bundletool validation, manifest/offline/backup policies,
-  licenses and 16KB native alignment pass. Current exact-version OSV scan covers131 components
+  licenses and 16 KB native alignment pass. Current exact-version OSV scan covers 131 components
   and reports no known advisories.
 
 Earlier unsuccessful attempts and their corrections remain in `docs/WORK_PROGRESS.md`.
 
 ## Signing and future builds
 
-The owner explicitly authorized the new permanent local signing identity:
-
-- Keystore: `~/Library/Application Support/Passkey Compass/signing/release.p12`.
-- Alias: `passkeycompass`.
-- Password: macOS Keychain service `com.passkeycompass.release-signing`,
-  account `passkey-compass-release`. No password is stored in this project.
-- Certificate SHA-256:
-  `c571cfa3c361fefb344b18875f6bbae891d6d8052309181b596b4863156a1305`.
-- Directory permissions0700; keystore0600; RSA4096. Keep an encrypted backup of the
-  keystore and recoverable Keychain credential so future updates retain this identity.
+The owner-authorized permanent signing identity is stored outside the repository in a protected
+credential manager. Exact filesystem paths, credential-manager identifiers and certificate
+fingerprints are intentionally omitted from tracked documentation. No signing password or
+keystore is stored in this project. Preserve the existing identity for future updates and keep an
+encrypted off-machine backup under the owner's control.
 
 From `passkey-compass-android/`:
 

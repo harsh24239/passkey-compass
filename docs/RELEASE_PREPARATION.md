@@ -1,20 +1,24 @@
 # Passkey Compass — local release preparation
 
-**Status: owner-signed1.0.2 app update verified/installed; external public-release gates remain, 2026-10-12.** This document covers
-engineering preparation. It is not independent security assessment or Play approval.
+> [!NOTE]
+> **Status:** Owner-signed 1.0.2 app update verified and installed on 2026-10-12. External
+> public-release gates remain open.
+
+This document covers engineering preparation. It is not an independent security assessment or
+Play approval.
 See [WORK_PROGRESS.md](WORK_PROGRESS.md) for exact executions and current blockers.
 
-**Latest P27:** signed1.0.2/code4 adds cancellable backup creation, accurate privacy text and
-installed-version display. App JVM68/68, tooling30/30, lint0/0, seven focused API35 cases and
+**Latest P27:** Signed 1.0.2 (version code 4) adds cancellable backup creation, accurate privacy text and
+installed-version display. App JVM 68/68, tooling 30/30, lint 0/0, seven focused API35 cases and
 current signed artifact/advisory checks pass. Minified split release opens About; same-UID
 Samsung update/launch passes. `PUBLISHING_PACKAGE.md` contains prepared listing/support copy
 and the real owner inputs needed for publication. `RELEASE_HANDOFF.md` is the current delivery map.
 
-**Earlier P25:** [RELEASE_HANDOFF.md](RELEASE_HANDOFF.md) records the signed version2 baseline,
+**Earlier P25:** [`RELEASE_HANDOFF.md`](RELEASE_HANDOFF.md) records the signed version 2 baseline,
 protected permanent signing identity, API30/API35 same-key split-update passes, Samsung
 manual-authenticated/SAF/Copy/process/2x/TalkBack scope and artifact hashes. Current suites:
-27 default cases and5 authenticated graph cases on each of API30/API35/Samsung; Python28/28,
-156 existing JVM cases, lint0/0 and required-signature/advisory checks pass. The owner-signed
+27 default cases and 5 authenticated graph cases on each of API30/API35/Samsung; Python 28/28,
+156 existing JVM cases, lint 0/0 and required-signature/advisory checks pass. The owner-signed
 APK is installed on Samsung; session QA packages and emulator credentials are cleaned.
 The paragraphs below labelled older checkpoints retain their historical signing/test status.
 
@@ -79,7 +83,7 @@ inactivity subsequently passed on Samsung API33 in section 26, together with the
 other three vault UI/lifecycle cases across runs. Test-only result scrolling and
 APK/lint checks passed; production/JVM/release source unchanged. The earlier vivo
 idle interval remains input-contaminated; wider hardware/recovery UI remains. Packaged verifier
-passed with 131 resolved runtime components and 16KB
+  passed with 131 resolved runtime components and 16 KB
 native alignment. Required-signature and partial-signing negative checks correctly
 rejected unsigned/incomplete inputs. Production signing remains unexecuted.
 
@@ -91,7 +95,7 @@ coroutine fix was verified; Samsung real SAF recovery/cancellation passed togeth
 abrupt foreground/background process
 death/same OS-saved task/Bundle restoration/fresh authenticated cold reopening passed.
 Intentionally killed preparations are not JUnit passes; provider is isolated synthetic
-ciphertext through the real Android picker; section32 also passes key-separated
+  ciphertext through the real Android picker; section 32 also passes key-separated
 cross-device source/receiver recovery. Final native/default-device checks passed
 in **3m 19s**: 154 JVM baseline (app 53 reran/others up-to-date), 20 reexecuted default
 API35 cases, debug/test/verification APKs, rebuilt unsigned minified APK/AAB, lint
@@ -118,7 +122,7 @@ python3 tools/verify_dependencies.py
 The verifier checks the **packaged APK**, not just the source manifest: application
 ID, non-debug/test-only mode, explicit offline/cleartext policy, reviewed exported
 components, modern/legacy backup exclusions, orientation/IME policy, notice assets,
-runtime inventory, zip alignment and 64-bit ELF 16KB load alignment. It writes
+runtime inventory, zip alignment and 64-bit ELF 16 KB load alignment. It writes
 artifact sizes/SHA-256/evidence to `app/build/reports/release-verification.json` and
 fails on contract changes. `allowBackup=false`/XML checks do not prove every OEM's
 transfer behavior. The optional AAB check covers structure/assets/ELF; delivery APKs

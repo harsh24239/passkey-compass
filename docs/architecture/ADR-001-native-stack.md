@@ -4,6 +4,12 @@
 
 Accepted for the current implementation.
 
+## Context
+
+Passkey Compass needs direct access to Android authentication, Keystore, lifecycle, document
+providers and backup-exclusion controls. The web/Figma project remains a visual reference and
+does not provide those production boundaries.
+
 ## Decision
 
 Keep the native application on:
@@ -42,7 +48,7 @@ A language switch would not automatically improve security. It would add:
 
 The security boundary should come from reviewed primitives, correct key separation, authenticated encryption, strict parsing, lifecycle/session handling, and tests—not from using a more exotic language.
 
-## Security implementation consequence
+## Security implementation consequences
 
 The app must not implement cryptography by hand in Kotlin or Rust. The next security-sensitive work should use:
 

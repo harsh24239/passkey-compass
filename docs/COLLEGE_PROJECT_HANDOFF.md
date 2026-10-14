@@ -1,16 +1,49 @@
-# Passkey Compass — college project handoff
+# Passkey Compass — academic evaluation guide
 
-**Scope:** classroom demonstration, source review and local engineering evaluation.
-**Current production project:** `passkey-compass-android/`
-**Play Store publication:** deferred.
+- **Scope:** classroom demonstration, source review and local engineering evaluation.
+- **Native application:** [`passkey-compass-android/`](../passkey-compass-android/).
+- **Evaluation version:** 1.0.2 (version code 4).
+- **Public distribution:** deferred; independent security review remains pending.
 
-The current signed evaluation build is **Passkey Compass 1.0.2, version code 4**. The
-GitHub/source and APK upload procedure is in [`EVALUATION_SUBMISSION.md`](EVALUATION_SUBMISSION.md).
-This classroom guide is the fastest demo path; `COMPLETION_CHECKLIST.md` defines the remaining
-external publication and independent-review gates.
+> [!NOTE]
+> The signed evaluation build is **Passkey Compass 1.0.2, version code 4**. Use synthetic
+> credentials and a disposable Android target throughout the demonstration.
 
-This document is the fastest way to build and demonstrate the project without requiring
-publisher signing credentials or Play Console setup.
+The GitHub/source and APK upload procedure is in
+[`EVALUATION_SUBMISSION.md`](EVALUATION_SUBMISSION.md). This classroom guide is the fastest demo
+path; `COMPLETION_CHECKLIST.md` defines the remaining external publication and independent-review
+gates.
+
+No publisher signing credentials or Play Console access are required to install the supplied
+evaluation APK or build a debug demonstration.
+
+## Evaluation overview
+
+**Problem addressed:** local device unlock and recovery after device loss are different security
+problems. Users need a clear way to preserve an encrypted snapshot and its matching key without
+assuming that a phone PIN, a tutorial or a developer support request can recover missing data.
+
+**Project objective:** implement that distinction in a native Android application with encrypted
+account storage, user-controlled recovery and explicit failure handling.
+
+Suggested review areas are:
+
+1. **Functionality:** account creation, editing, search, password generation and locking.
+2. **Architecture:** separation of Compose presentation, domain policy, cryptography and storage.
+3. **Recovery design:** separate file/key handling, authenticated preview and explicit replacement.
+4. **Verification quality:** traceable tests, documented failures and clear device-scope limits.
+5. **Usability:** concise recovery explanations, accessible controls and responsive layouts.
+
+These are suggested review areas, not an institution-approved marking rubric or a claim of
+research-study results.
+
+## Reading order
+
+- [Project overview](../README.md) — motivation, scope and repository layout.
+- [Native source map](PROJECT_CONTEXT.md#6-native-source-map) — implementation entry points.
+- [Architecture decisions](architecture/) — rationale and trade-offs.
+- [Release handoff](RELEASE_HANDOFF.md) — signed artifact identity and recorded verification.
+- [Completion checklist](COMPLETION_CHECKLIST.md) — remaining work and limitations.
 
 ## What the project demonstrates
 
@@ -21,20 +54,20 @@ publisher signing credentials or Play Console setup.
 - Authenticated backup preview and staged restore flow.
 - Explicit local-vault erase boundary that preserves external backup files.
 - Sensitive clipboard ownership, expiry and replacement protection.
-- Accessibility semantics, large-text responsive layouts and TalkBack acceptance.
+- Accessibility semantics, large-text responsive layouts and stated TalkBack acceptance scope.
 
 ## Requirements
 
 - Android Studio or the included Gradle wrapper.
-- JDK 17.
+- JDK 17 for module compilation and Java 25 for the declared Gradle daemon criteria.
 - Android SDK Platform 37.2 and Build-Tools 36.0.0.
-- Android 11/API 30 or newer emulator/device.
+- Android 11 (API 30) or newer emulator/device.
 - Python 3.11+ for the release verifier.
 
 The project-local SDK path is in the ignored `passkey-compass-android/local.properties`.
 Do not commit that machine-specific file.
 
-## Build the demo
+## Build the debug demo
 
 From `passkey-compass-android/`:
 
@@ -73,8 +106,9 @@ Do not use real passwords, personal recovery keys or personal backup files in th
 
 ## Install the signed evaluation APK
 
-Download `PasskeyCompass-1.0.2.apk` from the GitHub Release and install it on a disposable
-Android 11/API 30 or newer target. For a USB-connected device:
+Once the evaluation release is published, download `PasskeyCompass-1.0.2.apk` from its GitHub
+Release assets. Alternatively, use the supplied evaluation APK. Install it on a disposable
+Android 11 (API 30) or newer target. For a USB-connected device:
 
 ```sh
 adb install --user 0 PasskeyCompass-1.0.2.apk

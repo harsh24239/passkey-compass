@@ -1,20 +1,25 @@
-# Passkey Compass — UI navigation reference
+# Passkey Compass — UI navigation map
 
-This is the source prototype's navigation intent expressed as a UI/reference map. It is not a native route contract and does not implement permissions or vault authorization.
+This map records the source prototype's navigation intent for visual review. It is not a native
+route contract and does not implement permissions, authentication or vault authorization.
 
-## Primary tabs
+> [!NOTE]
+> Route names and transitions in this file describe presentation fixtures. The Android app uses
+> its own authenticated navigation graph and system-owned authentication/document-picker surfaces.
+
+## Primary navigation
 
 - **Vault** — `vault`, `detail`, `edit`, `locked`: browse/search accounts, inspect/edit/delete an account, and lock/unlock this phone.
 - **Recovery** — `recovery`, `backup`, `key`, `confirm-key`, `kit-done`, `practice`, `practice-done`, `restore`, `restore-key`, `checking`, `verified`, `restore-done`, `error`: prepare a file and separate key, learn the flow, or restore on a new phone.
 - **Passkeys** — `passkeys`, `service`: provider-specific guidance and a user-reported checklist; the app does not manage passkeys.
 - **Settings** — `settings`, plus `setup` when changing unlock: local unlock method and manual lock.
 
-## First-run path
+## First-run flow
 
 ```text
 welcome
   → setup
-  → simulated identity confirmation
+  → reference-only identity confirmation
   → vault
 ```
 
@@ -26,7 +31,7 @@ The first-run message distinguishes:
 
 The native app should preserve the copy while replacing the simulated identity step with a real Android authentication-bound key operation.
 
-## Vault path
+## Vault flow
 
 ```text
 vault
@@ -48,7 +53,7 @@ Reference behaviors:
 - Notes, provider status, and recovery status are shown as user-entered/reference data.
 - Existing backup snapshots do not update after account changes.
 
-## Recovery-kit path
+## Recovery-kit flow
 
 ```text
 recovery
@@ -68,7 +73,7 @@ Alternative transitions:
 
 The native implementation must use SAF and a reviewed encrypted backup format. The visible key ceremony is a UX reference only.
 
-## Practice path
+## Practice flow
 
 ```text
 recovery
@@ -81,7 +86,7 @@ recovery
 
 Practice is not a backup test in the source prototype. It must remain clearly isolated from the user's vault and must not imply that a real backup was verified.
 
-## Restore path
+## Restore flow
 
 ```text
 recovery
@@ -112,7 +117,7 @@ Native restore requirements beyond this map:
 - Stage and activate crash-safely.
 - Recreate new-device keys and local unlock; biometrics/passkeys do not transfer.
 
-## Passkey guidance path
+## Passkey guidance flow
 
 ```text
 passkeys

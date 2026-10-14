@@ -1,5 +1,10 @@
 # ADR-002: Staged restore with atomic generation selection
 
+## Status
+
+Accepted and implemented for the current encrypted-file architecture. Device durability,
+power-loss behavior and independent security review remain separate verification requirements.
+
 ## Decision
 
 Keep the native encrypted-file architecture. A restore writes a new, independently

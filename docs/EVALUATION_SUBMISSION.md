@@ -4,12 +4,16 @@ This is the short handoff for academic evaluation. The native Android applicatio
 production project in `passkey-compass-android/`. The root React/Figma files and the retained
 reference folders are included as design history and preview material.
 
-**Recommended arrangement:** keep one source of truth in GitHub, and use a separate local
-delivery folder only for the APK and the few documents a professor needs. Do not duplicate the
-whole project or maintain two copies of the source; duplicates can drift and accidentally retain
-old builds or local settings.
+> [!NOTE]
+> Use the signed 1.0.2 APK for classroom evaluation. Keep the complete source tree as the single
+> source of truth, and use a separate delivery folder only for the APK and professor-facing files.
 
-## What to give your professor
+**Recommended arrangement:** Keep one source of truth in GitHub and use a separate local delivery
+folder only for the APK and the few documents a professor needs. Do not duplicate the whole
+project or maintain two copies of the source; duplicates can drift and accidentally retain old
+builds or local settings.
+
+## Professor delivery contents
 
 1. **GitHub repository:** the complete source tree at this workspace root.
 2. **Installable APK:** upload
@@ -44,19 +48,23 @@ are documented and used by the Android build and workspace tooling.
 
 ## Safe upload procedure
 
-The workspace does not contain a Git repository yet. From the workspace root, after reviewing
-the staged file list:
+This workspace is already tracked in Git. Before publishing, review the remote, branch, staged
+file list and ignore rules. Do not upload local build output, signing material or personal data.
+From the workspace root:
 
 ```sh
-git init
-git add .
+git remote -v
+git status --short
+git add --all
 git status --short
 git diff --cached --stat
-git commit -m "Prepare Passkey Compass for evaluation"
+git commit -m "docs: prepare Passkey Compass for evaluation"
 ```
 
-Then create the GitHub repository and push it using GitHub's normal flow or `gh repo create`.
-Choose public/private visibility according to your professor's instructions.
+If you are working from a fresh source export instead of this repository, create a new Git
+repository only after reviewing the source tree and confirming that the ignore rules cover local
+artifacts. Choose public or private visibility according to your professor's instructions. Verify
+the destination before the first push.
 
 Create a GitHub Release after the source push and attach the APK:
 
@@ -64,7 +72,7 @@ Create a GitHub Release after the source push and attach the APK:
 gh release create v1.0.2 \
   "releases/PasskeyCompass-1.0.2/PasskeyCompass-1.0.2.apk" \
   --title "Passkey Compass 1.0.2" \
-  --notes-file docs/EVALUATION_SUBMISSION.md
+  --notes "Owner-signed academic evaluation build. See the repository documentation for the verified scope and known limitations."
 ```
 
 If you do not use `gh`, create the release in the GitHub web interface and upload the same
@@ -82,8 +90,8 @@ APK path manually.
   not application source. They remain locally available for development but are excluded from
   the public evaluation repository.
 
-The signing keystore is outside this workspace and its password is stored in macOS Keychain.
-Never upload it, a recovery key, a real password, a real backup file or a personal vault.
+The signing keystore and credential are outside this workspace and must remain outside GitHub.
+Never upload them, a recovery key, a real password, a real backup file or a personal vault.
 
 ## Professor quick start
 

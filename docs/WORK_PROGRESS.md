@@ -1,17 +1,17 @@
 # Passkey Compass — Work Progress
 
-**Last updated:** 2026-10-12  
-**Production project:** `passkey-compass-android/`  
-**Latest completed scope:** P29 GitHub/evaluation security audit and professor delivery staging  
-**Active phase:** P29 — Completed  
-**Next action:** Review the staged file list, then initialize/push GitHub when the owner chooses repository visibility and remote  
+- **Last updated:** 2026-10-14
+- **Production project:** `passkey-compass-android/`
+- **Latest completed scope:** P30 documentation quality and Markdown tooling
+- **Active phase:** P30 — Completed for the documentation/tooling scope
+- **Next action:** Begin the next owner-authorized implementation or publication phase; no runtime changes are required for P30.
 
 This is the maintained phase-by-phase execution log. Read it together with
-[`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md), which contains the architecture,
-security model and detailed verification history. Continue from the checkpoint
-below rather than restarting completed work.
+[`PROJECT_CONTEXT.md`](PROJECT_CONTEXT.md), which contains the architecture, security model and
+detailed verification history. Continue from the checkpoint below rather than restarting
+completed work.
 
-## Update this log immediately
+## How to maintain this log
 
 - At phase start, mark it **In progress** and name the active phase above.
 - After implementation, record the changes immediately. If required checks have
@@ -34,54 +34,61 @@ device verification and security/release work have their own pending phases.
 
 ## Current checkpoint
 
-- **P29 implemented — verification pending (2026-10-12):** audited names, permissions and
+- **P30 completed (2026-10-14):** audited all 28 project Markdown files for consistent structure,
+  terminology, safety boundaries, links, code fences and publisher-facing readability. Added
+  repository-local Markdown extension recommendations, a shared markdownlint-cli2 policy, a
+  reproducible `pnpm lint:md` command and `docs/DOCUMENTATION_GUIDE.md`. The workspace is
+  Git-tracked; this phase did not commit or push changes. No application or security behavior
+  changed.
+
+- **P29 completed (2026-10-12):** audited names, permissions and
   upload boundaries before GitHub setup. Root and source folder names are clear and consistent;
   no paths contain spaces/control characters, no symlinks or world-writable files were found,
-  and no files exceed100MB. No `.DS_Store`, `.p12`, `.jks` or `.keystore` files remain in the
+  and no files exceed 100 MB. No `.DS_Store`, `.p12`, `.jks` or `.keystore` files remain in the
   workspace. Added `.cursor/`, `.figma/`, `AGENTS.md` and `CLAUDE.md` to the GitHub ignore
   boundary because they are local workspace/editor instructions, not application source.
   Kept them locally for the development environment. Added a clear one-source-of-truth
   recommendation to `EVALUATION_SUBMISSION.md` and prepared the external Desktop folder
   `PasskeyCompass-Professor-Submission-1.0.2/` containing only README, APK, professor handoff,
   evaluation guide, release handoff, manifest and release-verification report. The full source
-  is not duplicated. Next: verify staging hashes/permissions and final ignored-file coverage.
+  is not duplicated. At that checkpoint, no commit, remote or push had been created. Next: verify
+  staging hashes/permissions and final ignored-file coverage.
 
 - **P29 verified (2026-10-12):** professor staging package passes an exact seven-file allowlist,
-  folder permission0700, file permissions0600 and APK SHA-256/size comparison against its
+  folder permission 0700, file permissions 0600 and APK SHA-256/size comparison against its
   release manifest. Workspace security checks pass: no control/double-space names, symlinks,
-  world-writable files or files over100MB; no `.DS_Store` or keystore formats. Ignore-boundary
+  world-writable files or files over 100 MB; no `.DS_Store` or keystore formats. Ignore-boundary
   assertions cover releases, APK/AAB files, Android local/build/cache output and workspace-only
   Figma/agent metadata. No tests were rerun because only packaging/docs/ignore boundaries changed.
-  No Git repository, commit, remote or push was created.
+  At that checkpoint, no Git repository, commit, remote or push was created.
 
-- **P28 completed (2026-10-12):** arranged the repository for GitHub and professor evaluation
 - **P28 completed (2026-10-12):** arranged the repository for GitHub and professor evaluation
   without moving build-critical source paths. Added `docs/EVALUATION_SUBMISSION.md` with the
-  exact source/APK handoff, recommended tree, safe `git init`/staging flow, GitHub Release
+  exact source/APK handoff, recommended tree, safe Git/staging flow, GitHub Release
   asset command, professor quick start and no-secrets rules. Updated the root README and
-  `COLLEGE_PROJECT_HANDOFF.md` to current signed1.0.2/code4 wording and removed stale unsigned
+  `COLLEGE_PROJECT_HANDOFF.md` to current signed 1.0.2 (version code 4) wording and removed stale unsigned
   evaluation instructions. Root `.gitignore` now explicitly keeps local `releases/` bundles
   out of source history while retaining its `.gitignore`; release APK/AAB remain available for
-  GitHub Release upload. Removed only generated `.DS_Store` files. No `.git` repository,
-  commit, remote, GitHub upload or release upload was created; the owner must choose the
-  repository visibility/remote before that step.
+  GitHub Release upload. Removed only generated `.DS_Store` files. At that historical
+  checkpoint, no `.git` repository, commit, remote, GitHub upload or release upload had been
+  created; repository publication remained owner-controlled.
 
 - **P28 verification (2026-10-12):** layout checks confirm the native project, evaluation guide,
-  Gradle wrapper and local1.0.2 APK/AAB are present. No `.DS_Store` files or keystore files
+  Gradle wrapper and local 1.0.2 APK/AAB are present. No `.DS_Store` files or keystore files
   remain under the workspace. `local.properties` remains only as the expected machine-local
   ignored SDK configuration. Root ignore rules cover delivery APK/AAB files, release bundles,
   Android build/cache output, Python caches, local SDK configuration and common keystore formats.
   Path and manifest checks confirm the evaluation files and release artifact identities. The
-  workspace has no `.git` repository yet, so Git's own ignore command was not run against the
-  project; no repository was initialized just to verify packaging. No tests were rerun because
-  this phase changed organization and documentation only.
+  the workspace did not yet have a `.git` repository, so Git's own ignore command was not run
+  against the project; no repository was initialized just to verify packaging. No tests were
+  rerun because this phase changed organization and documentation only.
 
 - **P27 completed for stated scope (2026-10-12):** `python3 tools/export_release_evidence.py
   --version-code 4 --version-name 1.0.2 --output ../releases/PasskeyCompass-1.0.2` succeeded,
   atomically publishing signed artifacts and documentation with **161 source identities**.
   Delivery folder contains APK/AAB, mapping, verification/advisory reports, manifest, handoff,
   work/security history, publishing package and packaged privacy text. Samsung retains only the
-  main1.0.2 app and existing preview; QA packages/unowned emulator were cleaned. This closes
+  main 1.0.2 app and existing preview; QA packages/unowned emulator were cleaned. This closes
   all actionable implementation work found in this pass. Public publisher identity/hosting,
   independent review and device/provider matrix items are genuinely owner/external work and
   remain explicitly documented rather than presented as app defects.
@@ -89,13 +96,13 @@ device verification and security/release work have their own pending phases.
 - **P27 signed runtime/update passed (2026-10-12):** `python3 tools/release_signing.py apks
   --output app/build/outputs/owner-signed-1.0.2.apks` and `bundletool install-apks
   --apks=app/build/outputs/owner-signed-1.0.2.apks --device-id=emulator-5562` pass. Cold
-  launch passes; public UI automation opens Privacy/About and observes **Version1.0.2 (4)**
+  launch passes; public UI automation opens Privacy/About and observes **Version 1.0.2 (4)**
   in the actual minified split release. First host probe failed because non-TTY
   `uiautomator dump /dev/tty` returned only its status, not XML; using `adb shell -tt`
   supplied the hierarchy and the bounded probe passed. This was a probe transport failure,
   not an app test pass. `adb -s R52N918J83P install -r --user 0
   app/build/outputs/apk/release/app-release.apk` then passed; package readback confirms
-  code4/name1.0.2, UID10829 and original first-install time. Samsung cold launch passes.
+  code 4/name 1.0.2, UID10829 and original first-install time. Samsung cold launch passes.
   No physical credential input or user-vault inspection occurred. Final export/cleanup pending.
 
 - **P27 signed artifacts verified (2026-10-12):** `python3 tools/release_signing.py build
@@ -105,24 +112,24 @@ device verification and security/release work have their own pending phases.
   --report app/build/reports/final-release-verification.json` passed. `apksigner verify --print-certs`
   matches the permanent certificate. `jarsigner -verify` reports a verified JAR with the same
   self-signed/no-timestamp/JarInputStream manifest-order notices recorded in P26. `bundletool
-  validate` passes; manifest dump confirms code4/name1.0.2. Fresh `SSL_CERT_FILE=/etc/ssl/cert.pem
-  python3 tools/verify_dependencies.py` reports no known advisories for131 components.
+  validate` passes; manifest dump confirms code 4/name 1.0.2. Fresh `SSL_CERT_FILE=/etc/ssl/cert.pem
+  python3 tools/verify_dependencies.py` reports no known advisories for 131 components.
   Next: minified delivery/About check, in-place Samsung update, versioned export and cleanup.
 
-- **P27 implementation verified; delivery pending (2026-10-12):** app XML confirms68/68
+- **P27 implementation verified; delivery pending (2026-10-12):** app XML confirms 68/68
   freshly executed JVM tests. Final `python3 -m unittest discover -s tools -p 'test_*.py'`
-  passes30/30 after adding publishing copy and privacy text to evidence export. `./gradlew
+  passes 30/30 after adding publishing copy and privacy text to evidence export. `./gradlew
   :domain:test :core:test :data:testDebugUnitTest :app:assembleDeviceVerification
   :app:assembleDeviceVerificationAndroidTest -PcompassTestBuildType=deviceVerification
   --max-workers=2 --no-daemon --console=plain` passed (34s). Unchanged domain/core/data tests
   were UP-TO-DATE, not newly executed. Current verification-variant app/test packaging passes;
   its existing test-only `isInsideSecureHardware` deprecation warning remains non-fatal. This
-  is compilation, not another manual-authenticated device run. Proceed to signed1.0.2/code4.
+  is compilation, not another manual-authenticated device run. Proceed to signed 1.0.2 (version code 4).
 
 - **P27 affected checks passed (2026-10-12):** `./gradlew :app:testDebugUnitTest
   :app:assembleDebug :app:assembleDebugAndroidTest :app:lintDebug -PcompassDebugSuffix=.releaseqa
-  --max-workers=2 --no-daemon --console=plain` passed (1m). RecoveryViewModel XML passes5/5;
-  app suite now contains68 cases; lint reports no issues. Matching isolated app/test APKs
+  --max-workers=2 --no-daemon --console=plain` passed (1m). RecoveryViewModel XML passes 5/5;
+  app suite now contains 68 cases; lint reports no issues. Matching isolated app/test APKs
   were installed on owned API35 with `adb -s emulator-5562 install -r -t --user 0 <apk>`.
   `adb -s emulator-5562 shell am instrument -w -r -e class
   com.passkeycompass.ui.recovery.RecoveryCancellationInstrumentedTest,com.passkeycompass.ui.PublicLayoutInstrumentedTest,com.passkeycompass.data.BackupDocumentsInstrumentedTest
@@ -132,8 +139,8 @@ device verification and security/release work have their own pending phases.
   cleanup, public About/navigation, and five real ContentResolver adapter checks. No hardware
   interaction or real cloud-provider execution is claimed. Python tooling passed30/30 before
   adding the publication/privacy files to the exporter; rerun that short suite with final tooling.
-  Listing short description checked at80/80 characters. Next: current verification-variant
-  packaging, signed artifact checks and an in-place1.0.2 update.
+  Listing short description checked at 80/80 characters. Next: current verification-variant
+  packaging, signed artifact checks and an in-place 1.0.2 update.
 
 - **P27 implemented — verification pending (2026-10-12):** added Cancel backup creation
   during PREPARING, generation-safe cancellation feedback and an incomplete-file notice.
@@ -141,7 +148,7 @@ device verification and security/release work have their own pending phases.
   extended cancellation/buffer cleanup coverage, plus one bounded delayed-provider Compose
   case that must suppress late key display after cancellation. About now shows installed
   package version/code; offline privacy text includes recovery-key copying, lifecycle limits,
-  explicit local erasure and partial-file cleanup. Defaults/signing helper target1.0.2/code4.
+  explicit local erasure and partial-file cleanup. Defaults/signing helper target 1.0.2/code 4.
   `PUBLISHING_PACKAGE.md` supplies listing/support copy and factual store-form inputs without
   inventing a publisher/contact/domain or submitting anything. Next: affected tests/lint,
   current instrumented recovery/provider/public-screen checks, then signed delivery.
@@ -150,13 +157,13 @@ device verification and security/release work have their own pending phases.
   summary. Inspect the remaining recovery/provider/interruption paths and shipping materials
   against the actual implementation/evidence, fix confirmed gaps, and verify affected paths.
   Do not repeat already-passing matrices without an unresolved reason or claim external
-  review/publication approval. Current installed/delivered artifact remains1.0.1/code3.
+  review/publication approval. Current installed/delivered artifact remains 1.0.1/code 3.
 
 - **P26 completed for stated scope (2026-10-12):** `python3 tools/export_release_evidence.py
   --version-code 3 --version-name 1.0.1 --output ../releases/PasskeyCompass-1.0.1` succeeded,
   verifying copied artifact/evidence hashes before atomic publication and recording **160 source
   identities**. The signed APK/AAB, minification mapping, verification/advisory reports, manifest
-  and pre-export documentation snapshot are delivered outside Gradle-clean paths. Existing1.0.0
+  and pre-export documentation snapshot are delivered outside Gradle-clean paths. Existing 1.0.0
   delivery is retained. Current APK SHA-256 is
   `a07c61fd7cd29d0416fa4bda65819dcf6454176efaf605f0a05df03ff2a18578`; AAB SHA-256 is
   `79788c3bcd7ad61391f42df605ca28f6465d6e74dddf10d0c6c05fe45b18a303`.
@@ -239,9 +246,9 @@ device verification and security/release work have their own pending phases.
   success although Android can reject it. The clipboard adapter also cancels previous cleanup
   before a replacement is confirmed, and recovery Clear reports success unconditionally.
   Fix these user-facing and ownership boundaries, with focused regression checks and an update
-  signed by the existing permanent key. P25's signed1.0.0 remains the prior verified artifact.
+  signed by the existing permanent key. P25's signed 1.0.0 remains the prior verified artifact.
 
-- **2026-10-12 final signed checkpoint:** owner-signed1.0.0/version2 installed on Samsung;
+- **2026-10-12 final signed checkpoint:** Owner-signed 1.0.0 (version code 2) installed on Samsung;
   default27/27 and authenticated5/5 pass on API30/API35/Samsung. Physical SAF/Copy/key-loss,
   controlled foreground/background restart and2x layouts pass. Owner reports signed-app
   TalkBack walkthrough acceptance. Permanent signed v1→v2 updates preserve exact passwords
@@ -629,6 +636,41 @@ vulnerability scan, independent human assessment or Play submission is claimed.
 - Evidence: `PROJECT_CONTEXT.md` section 49 and the execution entries below.
 
 ## Execution entries
+
+### 2026-10-14 — P30 started: Markdown documentation quality and tooling
+
+**Status:** In progress.
+
+- Auditing all repository Markdown files, including workspace guidance, Android instructions,
+  historical reports, architecture decisions and reference/demo documentation.
+- Added recommended VS Code Markdown extensions, editor settings and a repository-level
+  markdownlint-cli2 configuration. No application source or security behavior changed.
+- Resume action: finish the content/formatting pass, run Markdown lint and link checks, then
+  record the exact results before marking P30 complete.
+
+### 2026-10-14 — P30 completed: Markdown documentation quality and tooling
+
+**Status:** Completed — documentation and tooling scope.
+
+- Reviewed all 28 project Markdown files, including repository guidance, professor-facing
+  instructions, Android build documentation, architecture decisions, historical evidence and
+  reference/demo documentation. Generated dependency documentation and local release snapshots
+  remain excluded by the repository lint policy.
+- Added `docs/DOCUMENTATION_GUIDE.md`, repository-local VS Code recommendations/settings, the
+  pinned `markdownlint-cli2` development dependency and the `pnpm lint:md` script.
+- Corrected current-status contradictions, GitHub submission instructions, historical-scope
+  labels, heading/link consistency, terminology, safety boundaries and public signing-material
+  wording. No application, cryptographic, authentication or storage behavior changed.
+- Verification passed:
+  - `pnpm install --frozen-lockfile` — dependencies are up to date.
+  - `pnpm lint:md` — 28 files, zero errors.
+  - `pnpm build` — Vite production build passed.
+  - Repository link check — 28 files and 124 local targets resolved; markdownlint link-fragment
+    validation also passed.
+  - `git diff --check` — no whitespace errors.
+  - VS Code extensions `davidanson.vscode-markdownlint` and `yzhang.markdown-all-in-one` are installed.
+- No Android tests were rerun because this phase changed documentation and Markdown tooling only.
+- Next action: begin the next owner-authorized implementation or publication phase.
 
 ### 2026-10-04 — P08/P09 verified continuation checkpoint
 
@@ -3416,6 +3458,7 @@ durability targets remain.
   Gradle 9.6.0 downloaded successfully through the project wrapper. The project files and
   machine-specific `local.properties` were not changed.
 - **Passed, with tests actually rerun:**
+
   ```sh
   env JAVA_HOME=/tmp/omnirush/passkey-jdk25 \
     PATH=/tmp/omnirush/passkey-jdk25/bin:/tmp/omnirush/passkey-jdk17/bin:$PATH \
@@ -3423,6 +3466,7 @@ durability targets remain.
     -Dorg.gradle.java.installations.paths=/tmp/omnirush/passkey-jdk17,/tmp/omnirush/passkey-jdk25 \
     -Pandroid.injected.sdk.dir=/Users/harshkumar/Library/Android/sdk
   ```
+
   Result: **BUILD SUCCESSFUL in 39s**, 23 tasks executed. Domain, core and data JVM test
   tasks completed without failures; existing suite totals are domain 9, core 18 and data 74.
   The Android SDK platform/build-tools metadata was sufficient for the data library test.
@@ -3457,6 +3501,7 @@ durability targets remain.
 
 - **Status:** Blocked — sandbox architecture/toolchain; no production defect established.
 - **Native command attempted:**
+
   ```sh
   env JAVA_HOME=/tmp/omnirush/passkey-jdk25 \
     PATH=/tmp/omnirush/passkey-jdk25/bin:/tmp/omnirush/passkey-jdk17/bin:$PATH \
@@ -3465,6 +3510,7 @@ durability targets remain.
     -Dorg.gradle.java.installations.paths=/tmp/omnirush/passkey-jdk17,/tmp/omnirush/passkey-jdk25 \
     -Pandroid.injected.sdk.dir=/Users/harshkumar/Library/Android/sdk
   ```
+
 - **Observed:** Gradle reached app Kotlin compilation, release inventory generation and
   multiple packaging tasks. Inventory generation reported **131 components / zero license
   metadata gaps**. App debug/androidTest/release resource tasks failed when the cached
@@ -5352,7 +5398,7 @@ durability targets remain.
   **1/1,21.586s** (1333×728dp) pass real-IME Save/dialog/erase-cancellation assertions.
   Original font/rotation restored in host `finally`: font1.1, accelerometer1, user rotation1.
 - User explicitly chose **Create protected key**: authorized creating a permanent signing
-  keystore outside the project and storing its random password in macOS Keychain. No
+  keystore outside the project and storing its random password in a protected credential manager. No
   production password or keystore is to enter source, CLI arguments, output or progress logs.
 - **Status:** permanent signing/delivery In progress. Earlier test-signed artifacts retain
   their rehearsal designation. No Play submission or independent-review claim follows.
@@ -5367,10 +5413,10 @@ durability targets remain.
   and builds using PC_RELEASE_* environment variables with configuration cache disabled.
   Bundletool receives the password through `/dev/stdin`, never argv or a password file.
   Initial4 safety-boundary tests passed; added a fifth for bundletool's stdin boundary.
-- User-authorized keystore: `~/Library/Application Support/Passkey Compass/signing/release.p12`;
-  Keychain service `com.passkeycompass.release-signing`, account `passkey-compass-release`.
-  Certificate SHA-256: `c571cfa3c361fefb344b18875f6bbae891d6d8052309181b596b4863156a1305`.
-  This is a new local owner-authorized signing identity, not Play enrollment.
+- User-authorized keystore is stored outside the repository and protected by the owner's
+  credential manager. Exact paths, credential-manager identifiers and certificate fingerprints
+  are intentionally omitted from tracked documentation. This is a new local owner-authorized
+  signing identity, not Play enrollment.
 - `python3 tools/release_signing.py build --version-code 1 --version-name 1.0.0-rc1`
   passed (1m42s); signed APK/AAB and owner-signed universal delivery set generated.
   Replaced only the owned disposable-emulator rehearsal installs (never hardware vaults).
@@ -5381,7 +5427,7 @@ durability targets remain.
 - **Status:** final owner-signed version2 build/update/evidence verification pending.
 - **Next:** final signed build, same-key update on both emulators, artifact checks and hardware install.
 
-### 2026-10-12 — P25 owner-signed1.0.0 verified and installed
+### 2026-10-12 — P25 owner-signed 1.0.0 verified and installed
 
 - **Completed — signed build/runtime and available local/device scope.** P25's broader external
   review/provider/hardware/publication gates remain open; none is represented as executed.
@@ -5426,7 +5472,7 @@ durability targets remain.
 
 ### 2026-10-12 — P25 final delivery package verified
 
-- **Completed — signed1.0.0 installation/evidence handoff.**
+- **Completed — signed 1.0.0 installation/evidence handoff.**
 - `python3 tools/export_release_evidence.py --output ../releases/PasskeyCompass-1.0.0`
   passed and atomically published the APK/AAB, mapping, signature/advisory reports, security
   evidence, handoff and execution-history snapshot, plus **157 source-file SHA-256 identities**.

@@ -1,5 +1,10 @@
 # ADR-004: Durable local writes and cancellable checked-kit publication
 
+## Status
+
+Accepted and implemented for the current encrypted private-file repository. The documented JVM
+and build evidence does not establish physical power-loss durability or independent review.
+
 ## Decision
 
 Keep the encrypted private-file repository and all existing cryptographic formats.
